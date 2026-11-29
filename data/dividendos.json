@@ -1,7 +1,7 @@
 {
-  "updated_at": "28/11/2026 00:21",
-  "total": 639,
-  "total_registros": 70993,
+  "updated_at": "29/11/2026 13:55",
+  "total": 647,
+  "total_registros": 71000,
   "total_ativos": 1644,
   "dividendos": [
     {
@@ -4622,6 +4622,15 @@
       "dy": "13.15%"
     },
     {
+      "t": "PSSA3",
+      "n": "Porto Seguro S.A.",
+      "tipo": "DIVIDENDO",
+      "com": "2026-03-31",
+      "pag": "2026-11-27",
+      "val": 0.8861,
+      "dy": "24.36%"
+    },
+    {
       "t": "BCIA11",
       "n": "Bradesco Carteira Imobiliatia Ative- Fundo de Fundos de Investimento Imobiliario- FII Cotas",
       "tipo": "Rendimento",
@@ -4665,6 +4674,15 @@
       "pag": "2026-11-30",
       "val": 0.9947,
       "dy": "54.31%"
+    },
+    {
+      "t": "MDIA3",
+      "n": "M. Dias Branco SA Industria e Comercio de Alimentos",
+      "tipo": "DIVIDENDO",
+      "com": "2026-11-19",
+      "pag": "2026-11-30",
+      "val": 0.03,
+      "dy": "2.23%"
     },
     {
       "t": "PSSA3",
@@ -4793,6 +4811,15 @@
       "dy": "6.25%"
     },
     {
+      "t": "ALOS3",
+      "n": "Allos S.A.",
+      "tipo": "DIVIDENDO",
+      "com": "2026-11-19",
+      "pag": "2026-12-02",
+      "val": 0.2919,
+      "dy": "12.15%"
+    },
+    {
       "t": "INRD11",
       "n": "Inter Residence Fundo DE Investimento Imobiliario FII",
       "tipo": "Amortização",
@@ -4809,6 +4836,33 @@
       "pag": "2026-12-03",
       "val": 2.3787,
       "dy": "15.86%"
+    },
+    {
+      "t": "UGPA3",
+      "n": "Ultrapar Participacoes S.A.",
+      "tipo": "DIVIDENDO",
+      "com": "2026-11-23",
+      "pag": "2026-12-03",
+      "val": 1.0,
+      "dy": "36.96%"
+    },
+    {
+      "t": "BMGB4",
+      "n": "Banco Bmg SA BMG Pfd Registered Shs -144A- Reg S",
+      "tipo": "JRS CAP PROPRIO",
+      "com": "2026-11-23",
+      "pag": "2026-12-04",
+      "val": 0.1,
+      "dy": "22.99%"
+    },
+    {
+      "t": "CAMB3",
+      "n": "Cambuci SA",
+      "tipo": "DIVIDENDO",
+      "com": "2026-11-23",
+      "pag": "2026-12-07",
+      "val": 0.1,
+      "dy": "17.49%"
     },
     {
       "t": "ISAE3",
@@ -4917,6 +4971,24 @@
       "pag": "2026-12-16",
       "val": 0.16,
       "dy": "16.51%"
+    },
+    {
+      "t": "MRSA5B",
+      "n": "MRSA5B",
+      "tipo": "DIVIDENDO",
+      "com": "2026-04-30",
+      "pag": "2026-12-16",
+      "val": 1.1507,
+      "dy": "31.77%"
+    },
+    {
+      "t": "MRSA6B",
+      "n": "MRSA6B",
+      "tipo": "DIVIDENDO",
+      "com": "2026-04-30",
+      "pag": "2026-12-16",
+      "val": 1.1507,
+      "dy": "32.88%"
     },
     {
       "t": "VBBR3",
