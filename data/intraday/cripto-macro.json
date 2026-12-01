@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/12/2026 11:14",
+  "updated_at": "01/12/2026 11:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,20 +1128,20 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 177448.38,
-      "changePct": -0.005,
+      "price": 176383.63,
+      "changePct": -0.011000000000000001,
       "high": 178968.67,
-      "low": 177353.31
+      "low": 176330.33
     },
     {
       "ticker": "INDEXBVMF:IFIX",
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3671.18,
-      "changePct": -0.0054,
+      "price": 3657.7,
+      "changePct": -0.009000000000000001,
       "high": 3695.67,
-      "low": 3668.46
+      "low": 3657.59
     },
     {
       "ticker": "INDEXBVMF:SMLL",
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 12485.77,
-      "changePct": -0.0068000000000000005,
+      "price": 12428.22,
+      "changePct": -0.011399999999999999,
       "high": 12613.98,
-      "low": 12481.75
+      "low": 12425.18
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1188,30 +1188,30 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7344.73,
-      "changePct": 0.006500000000000001,
-      "high": 7372.7,
-      "low": 7304.94
+      "price": 7367.09,
+      "changePct": 0.003,
+      "high": 7382.94,
+      "low": 7360.68
     },
     {
       "ticker": "INDEXNASDAQ:.IXIC",
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24479.21,
-      "changePct": 0.014499999999999999,
-      "high": 24573.59,
-      "low": 24238.25
+      "price": 24565.69,
+      "changePct": 0.0034999999999999996,
+      "high": 24583.93,
+      "low": 24491.31
     },
     {
       "ticker": "INDEXDJX:.DJI",
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 50823.73,
-      "changePct": 0,
-      "high": null,
-      "low": null
+      "price": 50911.12,
+      "changePct": 0.0017000000000000001,
+      "high": 50960.5,
+      "low": 50771.17
     },
     {
       "ticker": "INDEXRUSSELL:RUT",
@@ -1238,8 +1238,8 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 10773.72,
-      "changePct": 0.0073,
+      "price": 10770.97,
+      "changePct": 0.0070999999999999995,
       "high": 10777.16,
       "low": 10694.31
     },
@@ -1248,10 +1248,10 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25527.08,
-      "changePct": 0.006,
+      "price": 25511.28,
+      "changePct": 0.0054,
       "high": 25594.91,
-      "low": 25486.53
+      "low": 25479.66
     },
     {
       "ticker": "INDEXEURO:SX5E",
