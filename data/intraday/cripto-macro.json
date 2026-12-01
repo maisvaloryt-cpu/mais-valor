@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/12/2026 15:14",
+  "updated_at": "01/12/2026 15:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,18 +1128,18 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 175328.23,
-      "changePct": -0.0169,
+      "price": 175067.95,
+      "changePct": -0.0184,
       "high": 178968.67,
-      "low": 175181.06
+      "low": 175066.45
     },
     {
       "ticker": "INDEXBVMF:IFIX",
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3633.73,
-      "changePct": -0.0155,
+      "price": 3632.99,
+      "changePct": -0.015700000000000002,
       "high": 3695.67,
       "low": 3628.59
     },
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 12330.79,
-      "changePct": -0.0192,
+      "price": 12314.71,
+      "changePct": -0.0204,
       "high": 12613.98,
-      "low": 12323.42
+      "low": 12314.45
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1188,8 +1188,8 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7396.16,
-      "changePct": 0.006999999999999999,
+      "price": 7396.52,
+      "changePct": 0.0070999999999999995,
       "high": 7411.48,
       "low": 7350.23
     },
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24742.51,
-      "changePct": 0.0108,
+      "price": 24745.94,
+      "changePct": 0.0109,
       "high": 24793.27,
       "low": 24491.31
     },
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 50982.66,
-      "changePct": 0.0031,
+      "price": 51022.54,
+      "changePct": 0.0039000000000000003,
       "high": 51070.89,
       "low": 50703.33
     },
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2772.38,
-      "changePct": 0.0077,
+      "price": 2770.66,
+      "changePct": 0.0070999999999999995,
       "high": 2778.13,
       "low": 2740.97
     },
