@@ -1,5 +1,5 @@
 {
-  "updated_at": "02/12/2026 10:14",
+  "updated_at": "02/12/2026 10:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,20 +1128,20 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 174631.19,
-      "changePct": 0,
-      "high": null,
-      "low": null
+      "price": 174549.38,
+      "changePct": -0.0005,
+      "high": 174985,
+      "low": 174272.7
     },
     {
       "ticker": "INDEXBVMF:IFIX",
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3615.97,
-      "changePct": 0,
-      "high": null,
-      "low": null
+      "price": 3619.38,
+      "changePct": 0.0009,
+      "high": 3621.79,
+      "low": 3613.26
     },
     {
       "ticker": "INDEXBVMF:SMLL",
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 12292.54,
-      "changePct": 0,
-      "high": null,
-      "low": null
+      "price": 12267.92,
+      "changePct": -0.002,
+      "high": 12300.87,
+      "low": 12237.65
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1209,9 +1209,9 @@
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
       "price": 50935.33,
-      "changePct": 0.0022,
-      "high": 51070.89,
-      "low": 50703.33
+      "changePct": 0,
+      "high": null,
+      "low": null
     },
     {
       "ticker": "INDEXRUSSELL:RUT",
@@ -1238,9 +1238,9 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 10863.42,
-      "changePct": 0.0072,
-      "high": 10863.51,
+      "price": 10867.58,
+      "changePct": 0.0076,
+      "high": 10872.69,
       "low": 10785.49
     },
     {
@@ -1248,7 +1248,7 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25732.28,
+      "price": 25732.79,
       "changePct": 0.0068000000000000005,
       "high": 25740.9,
       "low": 25568.54
