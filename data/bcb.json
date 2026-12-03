@@ -1,5 +1,5 @@
 {
-  "updated_at": "02/12/2026 13:30",
+  "updated_at": "03/12/2026 17:47",
   "cdi": {
     "diario": 0.050788,
     "anual": 13.65,
@@ -16,11 +16,11 @@
   "ipca": {
     "historico": [],
     "acumulado_12m": 4.63,
-    "stale": false
+    "stale": true
   },
   "poupanca": {
-    "mensal": 0.6714,
-    "anual": 8.36,
+    "mensal": 0.6696,
+    "anual": 8.34,
     "stale": false
   }
 }
