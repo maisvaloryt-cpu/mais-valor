@@ -1,63 +1,63 @@
 {
-  "updated_at": "03/12/2026 17:47",
+  "updated_at": "04/12/2026 07:28",
   "ibov": {
-    "val": 170610.22,
-    "chg": -1.5,
-    "chg_pts": -2598.98,
+    "val": 170703.0,
+    "chg": -1.45,
+    "chg_pts": -2506.2,
     "stale": false
   },
   "ifix": {
-    "val": 12.7,
-    "chg": -0.86,
-    "chg_pts": -0.11,
+    "val": 12.68,
+    "chg": -1.01,
+    "chg_pts": -0.13,
     "stale": false
   },
   "small": {
-    "val": 103.94,
-    "chg": -2.39,
-    "chg_pts": -2.55,
+    "val": 104.1,
+    "chg": -2.24,
+    "chg_pts": -2.38,
     "stale": false
   },
   "idiv": {
-    "val": 121.79,
-    "chg": -1.96,
-    "chg_pts": -2.44,
+    "val": 121.85,
+    "chg": -1.92,
+    "chg_pts": -2.38,
     "stale": false
   },
   "ibra": {
-    "val": 168.02,
-    "chg": -1.49,
-    "chg_pts": -2.55,
+    "val": 168.36,
+    "chg": -1.3,
+    "chg_pts": -2.21,
     "stale": false
   },
   "ifnc": {
-    "val": 167.13,
-    "chg": -2.78,
-    "chg_pts": -4.78,
+    "val": 167.35,
+    "chg": -2.65,
+    "chg_pts": -4.56,
     "stale": false
   },
   "sp500": {
-    "val": 7399.21,
-    "chg": -0.04,
-    "chg_pts": -3.3,
+    "val": 7405.98,
+    "chg": 0.05,
+    "chg_pts": 3.47,
     "stale": false
   },
   "nasdaq": {
-    "val": 24749.96,
-    "chg": 0.24,
-    "chg_pts": 58.43,
+    "val": 24773.02,
+    "chg": 0.33,
+    "chg_pts": 81.48,
     "stale": false
   },
   "dow": {
-    "val": 51135.77,
-    "chg": -0.25,
-    "chg_pts": -130.55,
+    "val": 51156.87,
+    "chg": -0.21,
+    "chg_pts": -109.45,
     "stale": false
   },
   "russell": {
-    "val": 2778.16,
-    "chg": -0.11,
-    "chg_pts": -2.93,
+    "val": 2778.7,
+    "chg": -0.09,
+    "chg_pts": -2.39,
     "stale": false
   }
 }

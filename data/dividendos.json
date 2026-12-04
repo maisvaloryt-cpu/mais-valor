@@ -1,90 +1,9 @@
 {
-  "updated_at": "03/12/2026 18:10",
-  "total": 620,
-  "total_registros": 71000,
-  "total_ativos": 1644,
+  "updated_at": "04/12/2026 07:47",
+  "total": 740,
+  "total_registros": 71288,
+  "total_ativos": 1646,
   "dividendos": [
-    {
-      "t": "BCIA11",
-      "n": "BCIA11",
-      "tipo": "Rendimento",
-      "com": "2026-09-30",
-      "pag": "2026-10-29",
-      "val": 0.86,
-      "dy": "12.59%"
-    },
-    {
-      "t": "CARR",
-      "n": "CARR",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-10-29",
-      "val": 0.24,
-      "dy": ""
-    },
-    {
-      "t": "COWC34",
-      "n": "COWC34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-10-29",
-      "val": 0.1298,
-      "dy": ""
-    },
-    {
-      "t": "CTGP34",
-      "n": "CTGP34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-10-29",
-      "val": 0.3919,
-      "dy": ""
-    },
-    {
-      "t": "IGTI11",
-      "n": "IGTI11",
-      "tipo": "DIVIDENDO",
-      "com": "2026-10-15",
-      "pag": "2026-10-29",
-      "val": 0.1687,
-      "dy": "8.15%"
-    },
-    {
-      "t": "IGTI3",
-      "n": "IGTI3",
-      "tipo": "DIVIDENDO",
-      "com": "2026-10-15",
-      "pag": "2026-10-29",
-      "val": 0.0241,
-      "dy": "9.80%"
-    },
-    {
-      "t": "PINE4",
-      "n": "PINE4",
-      "tipo": "JRS CAP PROPRIO",
-      "com": "2026-10-20",
-      "pag": "2026-10-29",
-      "val": 0.179,
-      "dy": "18.27%"
-    },
-    {
-      "t": "TMPS11",
-      "n": "TMPS11",
-      "tipo": "Amortização",
-      "com": "2026-10-22",
-      "pag": "2026-10-29",
-      "val": 6.5,
-      "dy": "115.61%"
-    },
-    {
-      "t": "Z1TS34",
-      "n": "Z1TS34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-10-29",
-      "val": 0.1162,
-      "dy": ""
-    },
     {
       "t": "ADC",
       "n": "ADC",
@@ -272,6 +191,15 @@
       "com": "",
       "pag": "2026-10-30",
       "val": 1.15,
+      "dy": ""
+    },
+    {
+      "t": "MSBR34",
+      "n": "MSBR34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-10-30",
+      "val": 0.906,
       "dy": ""
     },
     {
@@ -518,6 +446,15 @@
       "dy": ""
     },
     {
+      "t": "CATP34",
+      "n": "CATP34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-03",
+      "val": 0.6001,
+      "dy": ""
+    },
+    {
       "t": "ITUB3",
       "n": "ITUB3",
       "tipo": "JRS CAP PROPRIO",
@@ -534,6 +471,15 @@
       "pag": "2026-11-03",
       "val": 0.0182,
       "dy": "0.54%"
+    },
+    {
+      "t": "LIFE11",
+      "n": "LIFE11",
+      "tipo": "Rendimento",
+      "com": "",
+      "pag": "2026-11-03",
+      "val": 0.115,
+      "dy": "21.60%"
     },
     {
       "t": "MET",
@@ -822,6 +768,15 @@
       "pag": "2026-11-09",
       "val": 0.01,
       "dy": "10.00%"
+    },
+    {
+      "t": "FLMA11",
+      "n": "FLMA11",
+      "tipo": "Rendimento",
+      "com": "",
+      "pag": "2026-11-09",
+      "val": 1.11,
+      "dy": "8.98%"
     },
     {
       "t": "GARE11",
@@ -1292,6 +1247,15 @@
       "dy": ""
     },
     {
+      "t": "AAPL34",
+      "n": "AAPL34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-11",
+      "val": 0.0547,
+      "dy": ""
+    },
+    {
       "t": "BLMO11",
       "n": "BLMO11",
       "tipo": "Rendimento",
@@ -1580,6 +1544,15 @@
       "dy": ""
     },
     {
+      "t": "M1SC34",
+      "n": "M1SC34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-12",
+      "val": 0.181,
+      "dy": ""
+    },
+    {
       "t": "MCLO11",
       "n": "MCLO11",
       "tipo": "Rendimento",
@@ -1631,6 +1604,15 @@
       "com": "",
       "pag": "2026-11-12",
       "val": 0.1411,
+      "dy": ""
+    },
+    {
+      "t": "SCHW34",
+      "n": "SCHW34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-12",
+      "val": 0.1554,
       "dy": ""
     },
     {
@@ -2028,6 +2010,15 @@
       "pag": "2026-11-13",
       "val": 0.9,
       "dy": "15.88%"
+    },
+    {
+      "t": "SBUB34",
+      "n": "SBUB34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-13",
+      "val": 2.447,
+      "dy": ""
     },
     {
       "t": "SBUB34",
@@ -3569,6 +3560,15 @@
       "dy": "25.17%"
     },
     {
+      "t": "BG",
+      "n": "BG",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-17",
+      "val": 0.72,
+      "dy": ""
+    },
+    {
       "t": "BLCA11",
       "n": "BLCA11",
       "tipo": "Rendimento",
@@ -3668,12 +3668,111 @@
       "dy": "15.24%"
     },
     {
+      "t": "PSX",
+      "n": "PSX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-17",
+      "val": 1.33,
+      "dy": ""
+    },
+    {
       "t": "REGN34",
       "n": "REGN34",
       "tipo": "Dividendo",
       "com": "",
       "pag": "2026-11-17",
       "val": 0.0595,
+      "dy": ""
+    },
+    {
+      "t": "STE",
+      "n": "STE",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-17",
+      "val": 0.69,
+      "dy": ""
+    },
+    {
+      "t": "VRSN",
+      "n": "VRSN",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-17",
+      "val": 0.81,
+      "dy": ""
+    },
+    {
+      "t": "WAB",
+      "n": "WAB",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-17",
+      "val": 0.31,
+      "dy": ""
+    },
+    {
+      "t": "A1MT34",
+      "n": "A1MT34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.1898,
+      "dy": ""
+    },
+    {
+      "t": "ADM",
+      "n": "ADM",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.52,
+      "dy": ""
+    },
+    {
+      "t": "AFL",
+      "n": "AFL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.61,
+      "dy": ""
+    },
+    {
+      "t": "AMGN34",
+      "n": "AMGN34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.3365,
+      "dy": ""
+    },
+    {
+      "t": "APO",
+      "n": "APO",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.563,
+      "dy": ""
+    },
+    {
+      "t": "CHVX34",
+      "n": "CHVX34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.975,
+      "dy": ""
+    },
+    {
+      "t": "CVX",
+      "n": "CVX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 1.78,
       "dy": ""
     },
     {
@@ -3684,6 +3783,42 @@
       "pag": "2026-11-18",
       "val": 1.32,
       "dy": "22.02%"
+    },
+    {
+      "t": "ED",
+      "n": "ED",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.888,
+      "dy": ""
+    },
+    {
+      "t": "EQIX",
+      "n": "EQIX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 5.16,
+      "dy": ""
+    },
+    {
+      "t": "EXPE",
+      "n": "EXPE",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.48,
+      "dy": ""
+    },
+    {
+      "t": "HAS",
+      "n": "HAS",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.7,
+      "dy": ""
     },
     {
       "t": "IBCR11",
@@ -3704,6 +3839,33 @@
       "dy": "15.15%"
     },
     {
+      "t": "MCOR34",
+      "n": "MCOR34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.1133,
+      "dy": ""
+    },
+    {
+      "t": "MPC",
+      "n": "MPC",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 1.1,
+      "dy": ""
+    },
+    {
+      "t": "MSFT34",
+      "n": "MSFT34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.1473,
+      "dy": ""
+    },
+    {
       "t": "RBRR11",
       "n": "RBRR11",
       "tipo": "Rendimento",
@@ -3720,6 +3882,15 @@
       "pag": "2026-11-18",
       "val": 1.0,
       "dy": "15.46%"
+    },
+    {
+      "t": "REGN34",
+      "n": "REGN34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-18",
+      "val": 0.0595,
+      "dy": ""
     },
     {
       "t": "RENT3",
@@ -3758,6 +3929,24 @@
       "dy": "9.10%"
     },
     {
+      "t": "AMAT",
+      "n": "AMAT",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-19",
+      "val": 0.53,
+      "dy": ""
+    },
+    {
+      "t": "CNP",
+      "n": "CNP",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-19",
+      "val": 0.24,
+      "dy": ""
+    },
+    {
       "t": "HCRI11",
       "n": "HCRI11",
       "tipo": "Rendimento",
@@ -3767,6 +3956,24 @@
       "dy": "11.28%"
     },
     {
+      "t": "KKR",
+      "n": "KKR",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-19",
+      "val": 0.195,
+      "dy": ""
+    },
+    {
+      "t": "MAR",
+      "n": "MAR",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-19",
+      "val": 0.73,
+      "dy": ""
+    },
+    {
       "t": "MCCI11",
       "n": "MCCI11",
       "tipo": "Rendimento",
@@ -3774,6 +3981,15 @@
       "pag": "2026-11-19",
       "val": 1.0,
       "dy": "13.25%"
+    },
+    {
+      "t": "MSFT",
+      "n": "MSFT",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-19",
+      "val": 0.98,
+      "dy": ""
     },
     {
       "t": "PQDP11",
@@ -3848,6 +4064,87 @@
       "dy": "16.76%"
     },
     {
+      "t": "AMGN",
+      "n": "AMGN",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 2.52,
+      "dy": ""
+    },
+    {
+      "t": "CMI",
+      "n": "CMI",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 2.2,
+      "dy": ""
+    },
+    {
+      "t": "EVRG",
+      "n": "EVRG",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 0.723,
+      "dy": ""
+    },
+    {
+      "t": "FERG",
+      "n": "FERG",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 0.89,
+      "dy": ""
+    },
+    {
+      "t": "MCO",
+      "n": "MCO",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 1.03,
+      "dy": ""
+    },
+    {
+      "t": "REGN",
+      "n": "REGN",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 0.94,
+      "dy": ""
+    },
+    {
+      "t": "RTX",
+      "n": "RTX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 0.73,
+      "dy": ""
+    },
+    {
+      "t": "SNA",
+      "n": "SNA",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 2.75,
+      "dy": ""
+    },
+    {
+      "t": "TEL",
+      "n": "TEL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-20",
+      "val": 0.78,
+      "dy": ""
+    },
+    {
       "t": "ADSH11",
       "n": "ADSH11",
       "tipo": "Rendimento",
@@ -3864,6 +4161,15 @@
       "pag": "2026-11-23",
       "val": 0.05,
       "dy": "12.17%"
+    },
+    {
+      "t": "ATO",
+      "n": "ATO",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 1.09,
+      "dy": ""
     },
     {
       "t": "AURB11",
@@ -3911,6 +4217,15 @@
       "dy": "46.10%"
     },
     {
+      "t": "COWC34",
+      "n": "COWC34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 2.9193,
+      "dy": ""
+    },
+    {
       "t": "DOVL11",
       "n": "DOVL11",
       "tipo": "Rendimento",
@@ -3938,6 +4253,15 @@
       "dy": "14.88%"
     },
     {
+      "t": "MCHP",
+      "n": "MCHP",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 0.455,
+      "dy": ""
+    },
+    {
       "t": "MIDW11",
       "n": "MIDW11",
       "tipo": "Rendimento",
@@ -3962,7 +4286,7 @@
       "com": "2026-08-21",
       "pag": "2026-11-23",
       "val": 0.6741,
-      "dy": "19.61%"
+      "dy": "19.54%"
     },
     {
       "t": "RCFF11",
@@ -3992,6 +4316,15 @@
       "dy": "13.47%"
     },
     {
+      "t": "RYTT34",
+      "n": "RYTT34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 0.6539,
+      "dy": ""
+    },
+    {
       "t": "RZZI11",
       "n": "RZZI11",
       "tipo": "Rendimento",
@@ -4010,6 +4343,15 @@
       "dy": "9.49%"
     },
     {
+      "t": "TER",
+      "n": "TER",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 0.13,
+      "dy": ""
+    },
+    {
       "t": "TOPP11",
       "n": "TOPP11",
       "tipo": "Rendimento",
@@ -4019,6 +4361,15 @@
       "dy": "8.63%"
     },
     {
+      "t": "TSCO",
+      "n": "TSCO",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 0.24,
+      "dy": ""
+    },
+    {
       "t": "VTOT11",
       "n": "VTOT11",
       "tipo": "Rendimento",
@@ -4026,6 +4377,15 @@
       "pag": "2026-11-23",
       "val": 0.85,
       "dy": "18.15%"
+    },
+    {
+      "t": "VTRS",
+      "n": "VTRS",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-23",
+      "val": 0.12,
+      "dy": ""
     },
     {
       "t": "VVMR11",
@@ -4080,6 +4440,15 @@
       "pag": "2026-11-24",
       "val": 5.0,
       "dy": "5.24%"
+    },
+    {
+      "t": "COST",
+      "n": "COST",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 30.0,
+      "dy": ""
     },
     {
       "t": "CPLG11",
@@ -4181,6 +4550,33 @@
       "dy": "8.34%"
     },
     {
+      "t": "JNJ",
+      "n": "JNJ",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 1.34,
+      "dy": ""
+    },
+    {
+      "t": "JNJB34",
+      "n": "JNJB34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 0.4475,
+      "dy": ""
+    },
+    {
+      "t": "LH",
+      "n": "LH",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 0.72,
+      "dy": ""
+    },
+    {
       "t": "MANA11",
       "n": "MANA11",
       "tipo": "Rendimento",
@@ -4206,6 +4602,15 @@
       "pag": "2026-11-24",
       "val": 0.85,
       "dy": "17.81%"
+    },
+    {
+      "t": "PRU",
+      "n": "PRU",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 1.4,
+      "dy": ""
     },
     {
       "t": "RZAK11",
@@ -4235,6 +4640,33 @@
       "dy": "6.95%"
     },
     {
+      "t": "SPGI34",
+      "n": "SPGI34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 0.0985,
+      "dy": ""
+    },
+    {
+      "t": "VLO",
+      "n": "VLO",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 1.2,
+      "dy": ""
+    },
+    {
+      "t": "VRT",
+      "n": "VRT",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 0.1,
+      "dy": ""
+    },
+    {
       "t": "WTSP11",
       "n": "WTSP11",
       "tipo": "Rendimento",
@@ -4244,6 +4676,24 @@
       "dy": "16.00%"
     },
     {
+      "t": "XYL",
+      "n": "XYL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-24",
+      "val": 0.43,
+      "dy": ""
+    },
+    {
+      "t": "AMCR",
+      "n": "AMCR",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 0.66,
+      "dy": ""
+    },
+    {
       "t": "BTLG11",
       "n": "BTLG11",
       "tipo": "Rendimento",
@@ -4251,6 +4701,42 @@
       "pag": "2026-11-25",
       "val": 0.81,
       "dy": "9.94%"
+    },
+    {
+      "t": "CDW",
+      "n": "CDW",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 0.68,
+      "dy": ""
+    },
+    {
+      "t": "EFX",
+      "n": "EFX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 0.56,
+      "dy": ""
+    },
+    {
+      "t": "L",
+      "n": "L",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 0.063,
+      "dy": ""
+    },
+    {
+      "t": "NEM",
+      "n": "NEM",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 0.26,
+      "dy": ""
     },
     {
       "t": "RBRX11",
@@ -4287,6 +4773,24 @@
       "pag": "2026-11-25",
       "val": 0.1,
       "dy": "13.81%"
+    },
+    {
+      "t": "SPGI",
+      "n": "SPGI",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 0.97,
+      "dy": ""
+    },
+    {
+      "t": "TMUS",
+      "n": "TMUS",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-25",
+      "val": 1.17,
+      "dy": ""
     },
     {
       "t": "BRBI11",
@@ -4370,6 +4874,42 @@
       "dy": "10.37%"
     },
     {
+      "t": "YUMR34",
+      "n": "YUMR34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-26",
+      "val": 1.4836,
+      "dy": ""
+    },
+    {
+      "t": "BAX",
+      "n": "BAX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-27",
+      "val": 0.01,
+      "dy": ""
+    },
+    {
+      "t": "FTV",
+      "n": "FTV",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-27",
+      "val": 0.07,
+      "dy": ""
+    },
+    {
+      "t": "HII",
+      "n": "HII",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-27",
+      "val": 1.41,
+      "dy": ""
+    },
+    {
       "t": "MTRE3",
       "n": "MTRE3",
       "tipo": "DIVIDENDO",
@@ -4379,6 +4919,24 @@
       "dy": "13.15%"
     },
     {
+      "t": "NEE",
+      "n": "NEE",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-27",
+      "val": 0.623,
+      "dy": ""
+    },
+    {
+      "t": "NOCG34",
+      "n": "NOCG34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-27",
+      "val": 0.2036,
+      "dy": ""
+    },
+    {
       "t": "PSSA3",
       "n": "PSSA3",
       "tipo": "DIVIDENDO",
@@ -4386,6 +4944,33 @@
       "pag": "2026-11-27",
       "val": 0.8861,
       "dy": "24.36%"
+    },
+    {
+      "t": "YUM",
+      "n": "YUM",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-27",
+      "val": 0.75,
+      "dy": ""
+    },
+    {
+      "t": "ADC",
+      "n": "ADC",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.271,
+      "dy": ""
+    },
+    {
+      "t": "ALL",
+      "n": "ALL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 1.08,
+      "dy": ""
     },
     {
       "t": "BCIA11",
@@ -4406,6 +4991,24 @@
       "dy": "8.29%"
     },
     {
+      "t": "CBOE",
+      "n": "CBOE",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.86,
+      "dy": ""
+    },
+    {
+      "t": "CSX",
+      "n": "CSX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.14,
+      "dy": ""
+    },
+    {
       "t": "CURY3",
       "n": "CURY3",
       "tipo": "DIVIDENDO",
@@ -4413,6 +5016,42 @@
       "pag": "2026-11-30",
       "val": 0.6493,
       "dy": "26.38%"
+    },
+    {
+      "t": "DD",
+      "n": "DD",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.6,
+      "dy": ""
+    },
+    {
+      "t": "DOV",
+      "n": "DOV",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.525,
+      "dy": ""
+    },
+    {
+      "t": "DOW",
+      "n": "DOW",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.35,
+      "dy": ""
+    },
+    {
+      "t": "EL",
+      "n": "EL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.35,
+      "dy": ""
     },
     {
       "t": "EZTC3",
@@ -4424,6 +5063,24 @@
       "dy": "7.89%"
     },
     {
+      "t": "FDS",
+      "n": "FDS",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 1.16,
+      "dy": ""
+    },
+    {
+      "t": "HUBB",
+      "n": "HUBB",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 1.52,
+      "dy": ""
+    },
+    {
       "t": "LOGG3",
       "n": "LOGG3",
       "tipo": "DIVIDENDO",
@@ -4431,6 +5088,24 @@
       "pag": "2026-11-30",
       "val": 0.9947,
       "dy": "54.31%"
+    },
+    {
+      "t": "LYB",
+      "n": "LYB",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.69,
+      "dy": ""
+    },
+    {
+      "t": "MCDC34",
+      "n": "MCDC34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.348,
+      "dy": ""
     },
     {
       "t": "MDIA3",
@@ -4442,6 +5117,24 @@
       "dy": "2.23%"
     },
     {
+      "t": "NOC",
+      "n": "NOC",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 2.47,
+      "dy": ""
+    },
+    {
+      "t": "O",
+      "n": "O",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.274,
+      "dy": ""
+    },
+    {
       "t": "PSSA3",
       "n": "PSSA3",
       "tipo": "DIVIDENDO",
@@ -4449,6 +5142,15 @@
       "pag": "2026-11-30",
       "val": 0.8861,
       "dy": "24.36%"
+    },
+    {
+      "t": "Q",
+      "n": "Q",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.08,
+      "dy": ""
     },
     {
       "t": "RAIL3",
@@ -4487,6 +5189,24 @@
       "dy": "42.43%"
     },
     {
+      "t": "VYLR",
+      "n": "VYLR",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-11-30",
+      "val": 0.13,
+      "dy": ""
+    },
+    {
+      "t": "BALL",
+      "n": "BALL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.2,
+      "dy": ""
+    },
+    {
       "t": "BBDC3",
       "n": "BBDC3",
       "tipo": "JRS CAP PROPRIO",
@@ -4523,6 +5243,60 @@
       "dy": "3.70%"
     },
     {
+      "t": "COCA34",
+      "n": "COCA34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.4463,
+      "dy": ""
+    },
+    {
+      "t": "EXPD",
+      "n": "EXPD",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.81,
+      "dy": ""
+    },
+    {
+      "t": "GSGI34",
+      "n": "GSGI34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.5845,
+      "dy": ""
+    },
+    {
+      "t": "HIG",
+      "n": "HIG",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.67,
+      "dy": ""
+    },
+    {
+      "t": "HLT",
+      "n": "HLT",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.15,
+      "dy": ""
+    },
+    {
+      "t": "IBKR",
+      "n": "IBKR",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.15,
+      "dy": ""
+    },
+    {
       "t": "ITUB3",
       "n": "ITUB3",
       "tipo": "JRS CAP PROPRIO",
@@ -4539,6 +5313,123 @@
       "pag": "2026-12-01",
       "val": 0.0182,
       "dy": "0.54%"
+    },
+    {
+      "t": "KEY",
+      "n": "KEY",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.205,
+      "dy": ""
+    },
+    {
+      "t": "KO",
+      "n": "KO",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.53,
+      "dy": ""
+    },
+    {
+      "t": "L1RC34",
+      "n": "L1RC34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.0287,
+      "dy": ""
+    },
+    {
+      "t": "LIFE11",
+      "n": "LIFE11",
+      "tipo": "Rendimento",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.115,
+      "dy": "21.60%"
+    },
+    {
+      "t": "LMT",
+      "n": "LMT",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 3.6,
+      "dy": ""
+    },
+    {
+      "t": "LMTB34",
+      "n": "LMTB34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 17.959,
+      "dy": ""
+    },
+    {
+      "t": "MCD",
+      "n": "MCD",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 1.93,
+      "dy": ""
+    },
+    {
+      "t": "MCK",
+      "n": "MCK",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.94,
+      "dy": ""
+    },
+    {
+      "t": "MLM",
+      "n": "MLM",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.84,
+      "dy": ""
+    },
+    {
+      "t": "MTB",
+      "n": "MTB",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 1.8,
+      "dy": ""
+    },
+    {
+      "t": "NIKE34",
+      "n": "NIKE34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 1.2072,
+      "dy": ""
+    },
+    {
+      "t": "NKE",
+      "n": "NKE",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.41,
+      "dy": ""
+    },
+    {
+      "t": "NVDC34",
+      "n": "NVDC34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.0212,
+      "dy": ""
     },
     {
       "t": "RADL3",
@@ -4568,6 +5459,60 @@
       "dy": "6.25%"
     },
     {
+      "t": "RF",
+      "n": "RF",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.3,
+      "dy": ""
+    },
+    {
+      "t": "RURA11",
+      "n": "RURA11",
+      "tipo": "Rendimento",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.1,
+      "dy": "15.77%"
+    },
+    {
+      "t": "SWK",
+      "n": "SWK",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.84,
+      "dy": ""
+    },
+    {
+      "t": "TPL",
+      "n": "TPL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.6,
+      "dy": ""
+    },
+    {
+      "t": "TSN",
+      "n": "TSN",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.52,
+      "dy": ""
+    },
+    {
+      "t": "UHS",
+      "n": "UHS",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-01",
+      "val": 0.2,
+      "dy": ""
+    },
+    {
       "t": "ALOS3",
       "n": "ALOS3",
       "tipo": "DIVIDENDO",
@@ -4575,6 +5520,42 @@
       "pag": "2026-12-02",
       "val": 0.2919,
       "dy": "12.15%"
+    },
+    {
+      "t": "AVY",
+      "n": "AVY",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 1.0,
+      "dy": ""
+    },
+    {
+      "t": "GS",
+      "n": "GS",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 5.0,
+      "dy": ""
+    },
+    {
+      "t": "HAL",
+      "n": "HAL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.17,
+      "dy": ""
+    },
+    {
+      "t": "HOME34",
+      "n": "HOME34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.343,
+      "dy": ""
     },
     {
       "t": "INRD11",
@@ -4586,6 +5567,87 @@
       "dy": "111.82%"
     },
     {
+      "t": "LRCX",
+      "n": "LRCX",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.33,
+      "dy": ""
+    },
+    {
+      "t": "NVDA",
+      "n": "NVDA",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.25,
+      "dy": ""
+    },
+    {
+      "t": "ODFL",
+      "n": "ODFL",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.29,
+      "dy": ""
+    },
+    {
+      "t": "PFG",
+      "n": "PFG",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.85,
+      "dy": ""
+    },
+    {
+      "t": "QCOM34",
+      "n": "QCOM34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.2698,
+      "dy": ""
+    },
+    {
+      "t": "SLB",
+      "n": "SLB",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.295,
+      "dy": ""
+    },
+    {
+      "t": "Z1OM34",
+      "n": "Z1OM34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-02",
+      "val": 0.041,
+      "dy": ""
+    },
+    {
+      "t": "AES",
+      "n": "AES",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-03",
+      "val": 0.0637,
+      "dy": ""
+    },
+    {
+      "t": "BOAC34",
+      "n": "BOAC34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-03",
+      "val": 0.2821,
+      "dy": ""
+    },
+    {
       "t": "BPAR3",
       "n": "BPAR3",
       "tipo": "JRS CAP PROPRIO",
@@ -4593,6 +5655,24 @@
       "pag": "2026-12-03",
       "val": 2.3787,
       "dy": "15.86%"
+    },
+    {
+      "t": "EBAY34",
+      "n": "EBAY34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-03",
+      "val": 0.5831,
+      "dy": ""
+    },
+    {
+      "t": "PYPL34",
+      "n": "PYPL34",
+      "tipo": "Dividendo",
+      "com": "",
+      "pag": "2026-12-03",
+      "val": 0.0261,
+      "dy": ""
     },
     {
       "t": "UGPA3",
@@ -4835,7 +5915,7 @@
       "com": "2026-08-21",
       "pag": "2026-12-21",
       "val": 0.2025,
-      "dy": "5.89%"
+      "dy": "5.87%"
     },
     {
       "t": "PETR4",
@@ -4844,7 +5924,7 @@
       "com": "2026-08-21",
       "pag": "2026-12-21",
       "val": 0.4716,
-      "dy": "13.72%"
+      "dy": "13.67%"
     },
     {
       "t": "DEXP3",
