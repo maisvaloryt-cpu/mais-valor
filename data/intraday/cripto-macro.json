@@ -1,5 +1,5 @@
 {
-  "updated_at": "04/12/2026 10:44",
+  "updated_at": "04/12/2026 11:14",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,9 +1128,9 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 170563.47,
-      "changePct": -0.0008,
-      "high": 171016.02,
+      "price": 171035.61,
+      "changePct": 0.0019,
+      "high": 171507.16,
       "low": 170345.72
     },
     {
@@ -1138,9 +1138,9 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3587.36,
-      "changePct": 0.0011,
-      "high": 3595.51,
+      "price": 3593.83,
+      "changePct": 0.0029,
+      "high": 3595.89,
       "low": 3583.73
     },
     {
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11928.27,
-      "changePct": -0.0004,
-      "high": 11975.26,
-      "low": 11922.34
+      "price": 11948.08,
+      "changePct": 0.0012,
+      "high": 11981.85,
+      "low": 11918.01
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1238,9 +1238,9 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 11013.54,
-      "changePct": 0.008,
-      "high": 11015.35,
+      "price": 11014.98,
+      "changePct": 0.008100000000000001,
+      "high": 11020.37,
       "low": 10914.08
     },
     {
@@ -1248,9 +1248,9 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25932.21,
-      "changePct": 0.0046,
-      "high": 25959,
+      "price": 25980.85,
+      "changePct": 0.006500000000000001,
+      "high": 25988.37,
       "low": 25683.29
     },
     {
