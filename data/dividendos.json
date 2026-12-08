@@ -1,89 +1,17 @@
 {
-  "updated_at": "06/12/2026 14:00",
-  "total": 917,
+  "updated_at": "08/12/2026 04:18",
+  "total": 908,
   "total_registros": 71353,
   "total_ativos": 1649,
   "dividendos": [
     {
-      "t": "AON",
-      "n": "AON",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 0.82,
-      "dy": ""
-    },
-    {
-      "t": "BX",
-      "n": "BX",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 1.12,
-      "dy": ""
-    },
-    {
-      "t": "C",
-      "n": "C",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 0.67,
-      "dy": ""
-    },
-    {
-      "t": "KMI",
-      "n": "KMI",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 0.298,
-      "dy": ""
-    },
-    {
-      "t": "LVS",
-      "n": "LVS",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 0.3,
-      "dy": ""
-    },
-    {
-      "t": "NRG",
-      "n": "NRG",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 0.475,
-      "dy": ""
-    },
-    {
-      "t": "OKE",
-      "n": "OKE",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 1.07,
-      "dy": ""
-    },
-    {
-      "t": "PNW",
-      "n": "PNW",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-02",
-      "val": 0.925,
-      "dy": ""
-    },
-    {
       "t": "BBDC3",
-      "n": "BBDC3",
+      "n": "Banco Bradesco SA",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-10-01",
       "pag": "2026-11-03",
       "val": 0.0172,
-      "dy": "1.42%"
+      "dy": "1.61%"
     },
     {
       "t": "BBDC4",
@@ -146,7 +74,7 @@
       "com": "2026-09-30",
       "pag": "2026-11-03",
       "val": 0.0182,
-      "dy": "0.53%"
+      "dy": "0.55%"
     },
     {
       "t": "MET",
@@ -240,12 +168,12 @@
     },
     {
       "t": "WLMM4",
-      "n": "WLMM4",
+      "n": "WLM Participacoes e Comercio de Maquinas e Veiculos SA Pfd",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-10-09",
       "pag": "2026-11-05",
       "val": 0.2865,
-      "dy": "22.94%"
+      "dy": "23.63%"
     },
     {
       "t": "CCL",
@@ -339,12 +267,12 @@
     },
     {
       "t": "ABCP11",
-      "n": "ABCP11",
+      "n": "Fundo de Investimento Imobiliario Grand Plaza Shopping Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-09",
       "val": 0.55,
-      "dy": "9.73%"
+      "dy": "9.96%"
     },
     {
       "t": "AIEC11",
@@ -366,7 +294,7 @@
     },
     {
       "t": "AQPA11",
-      "n": "AQPA11",
+      "n": "Arquipeo Fundo De Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-09",
@@ -393,7 +321,7 @@
     },
     {
       "t": "BFCC11",
-      "n": "BFCC11",
+      "n": "BFC Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-09",
@@ -447,12 +375,12 @@
     },
     {
       "t": "HOSI11",
-      "n": "HOSI11",
+      "n": "Fundo de Investimento Imobiliario Housi",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-09",
       "val": 0.07,
-      "dy": "1.20%"
+      "dy": "1.17%"
     },
     {
       "t": "HSAF11",
@@ -591,21 +519,21 @@
     },
     {
       "t": "RZTR11",
-      "n": "RZTR11",
+      "n": "Fundo de Investimento Imobiliario Riza Terrax",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-09",
       "val": 0.85,
-      "dy": "14.78%"
+      "dy": "14.85%"
     },
     {
       "t": "SANB11",
-      "n": "SANB11",
+      "n": "Banco Santander (Brasil) S.A. Units Cons of 1 Sh + 1 Pfd Sh",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-10-20",
       "pag": "2026-11-09",
       "val": 0.401,
-      "dy": "17.40%"
+      "dy": "17.50%"
     },
     {
       "t": "SANB3",
@@ -645,12 +573,12 @@
     },
     {
       "t": "VGRI11",
-      "n": "VGRI11",
+      "n": "Valora Renda Imobiliaria Fundo De Investimento Imobiliario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-09",
       "val": 0.08,
-      "dy": "18.15%"
+      "dy": "18.90%"
     },
     {
       "t": "VMC",
@@ -708,21 +636,21 @@
     },
     {
       "t": "FIIB11",
-      "n": "FIIB11",
+      "n": "Fundo de Investimento Industrial do Brasil Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-10",
       "val": 3.5,
-      "dy": "10.00%"
+      "dy": "10.10%"
     },
     {
       "t": "GGRC11",
-      "n": "GGRC11",
+      "n": "Zagros Renda Imobiliaria Fundo de Investimento Imobiliario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-03",
       "pag": "2026-11-10",
       "val": 0.1,
-      "dy": "13.99%"
+      "dy": "14.81%"
     },
     {
       "t": "IBM",
@@ -744,21 +672,21 @@
     },
     {
       "t": "NVHO11",
-      "n": "NVHO11",
+      "n": "Fundo de Investimento Imobiliario Novo Horizonte Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-10",
       "val": 0.1,
-      "dy": "10.00%"
+      "dy": "9.94%"
     },
     {
       "t": "PATC11",
-      "n": "PATC11",
+      "n": "Patria Edificios Corporativos Fundo Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-10",
       "val": 0.09,
-      "dy": "3.13%"
+      "dy": "3.18%"
     },
     {
       "t": "PCAR",
@@ -915,12 +843,12 @@
     },
     {
       "t": "LMAI11",
-      "n": "LMAI11",
+      "n": "LABINA Multi Ativos Imobiliarios - Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-11",
       "val": 0.23,
-      "dy": "8.89%"
+      "dy": "8.93%"
     },
     {
       "t": "TJXC34",
@@ -1122,21 +1050,21 @@
     },
     {
       "t": "KFEN11",
-      "n": "KFEN11",
+      "n": "Kinea Fenix Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-12",
       "val": 7.65,
-      "dy": "8.35%"
+      "dy": "11.06%"
     },
     {
       "t": "KLBN11",
-      "n": "KLBN11",
+      "n": "Klabin SA Ctf de Deposito de Acoes Cons of 1 Sh + 4 Pfd Shs",
       "tipo": "DIVIDENDO",
       "com": "2025-12-15",
       "pag": "2026-11-12",
       "val": 0.228,
-      "dy": "16.27%"
+      "dy": "17.81%"
     },
     {
       "t": "KLBN3",
@@ -1275,21 +1203,21 @@
     },
     {
       "t": "TMPS11",
-      "n": "TMPS11",
+      "n": "Itau Tempus Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-12",
       "val": 0.75,
-      "dy": "13.34%"
+      "dy": "14.31%"
     },
     {
       "t": "ALMI11",
-      "n": "ALMI11",
+      "n": "Fundo de Investimento Imobiliario Torre Almirante Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-13",
       "val": 8.55,
-      "dy": "16.82%"
+      "dy": "17.10%"
     },
     {
       "t": "BBIG11",
@@ -1311,7 +1239,7 @@
     },
     {
       "t": "CASN3",
-      "n": "CASN3",
+      "n": "Companhia Catarinense de Águas e Saneamento - CASAN",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-11-13",
       "pag": "2026-11-13",
@@ -1320,7 +1248,7 @@
     },
     {
       "t": "CASN4",
-      "n": "CASN4",
+      "n": "Companhia Catarinense de Águas e Saneamento - CASAN",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-11-13",
       "pag": "2026-11-13",
@@ -1446,12 +1374,12 @@
     },
     {
       "t": "HGIC11",
-      "n": "HGIC11",
+      "n": "HGI Creditos Imobiliarios Fundo de Investimento",
       "tipo": "Rendimento",
       "com": "2026-11-06",
       "pag": "2026-11-13",
       "val": 0.6,
-      "dy": "19.17%"
+      "dy": "18.61%"
     },
     {
       "t": "HON",
@@ -1518,12 +1446,12 @@
     },
     {
       "t": "KNHY11",
-      "n": "KNHY11",
+      "n": "Kinea High Yield CRI Fundo De Investimento Imobiliario - FII",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-13",
       "val": 0.86,
-      "dy": "11.06%"
+      "dy": "11.42%"
     },
     {
       "t": "KNIP11",
@@ -1770,12 +1698,12 @@
     },
     {
       "t": "VRTA11",
-      "n": "VRTA11",
+      "n": "Fator Verita Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-13",
       "val": 0.85,
-      "dy": "15.08%"
+      "dy": "16.09%"
     },
     {
       "t": "VRTM11",
@@ -1797,12 +1725,12 @@
     },
     {
       "t": "ZAVC11",
-      "n": "ZAVC11",
+      "n": "Zavit Credito Imobiliario - Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-13",
       "val": 0.13,
-      "dy": "16.96%"
+      "dy": "17.35%"
     },
     {
       "t": "ZAVI11",
@@ -1815,12 +1743,12 @@
     },
     {
       "t": "NEWU11",
-      "n": "NEWU11",
+      "n": "Newport Renda Urbana Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-15",
       "val": 0.7,
-      "dy": "7.37%"
+      "dy": "7.70%"
     },
     {
       "t": "AGRO3",
@@ -1842,21 +1770,21 @@
     },
     {
       "t": "ATSA11",
-      "n": "ATSA11",
+      "n": "CSHG Atrium Shopping Santo Andre Fundo de Investimento Imobiliario-FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.2,
-      "dy": "3.96%"
+      "dy": "3.97%"
     },
     {
       "t": "AZPL11",
-      "n": "AZPL11",
+      "n": "AZ Quest Panorama Logistica Fundo De Investimento Imobiliario Renda",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.08,
-      "dy": "12.97%"
+      "dy": "12.66%"
     },
     {
       "t": "BBFO11",
@@ -1887,12 +1815,12 @@
     },
     {
       "t": "BIME11",
-      "n": "BIME11",
+      "n": "Brio Multiestrategia Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-06",
       "pag": "2026-11-16",
       "val": 0.06,
-      "dy": "16.74%"
+      "dy": "17.14%"
     },
     {
       "t": "BLMG11",
@@ -1914,21 +1842,21 @@
     },
     {
       "t": "BNFS11",
-      "n": "BNFS11",
+      "n": "Banrisul Novas Fronteiras Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.4,
-      "dy": "14.64%"
+      "dy": "14.49%"
     },
     {
       "t": "BRCO11",
-      "n": "BRCO11",
+      "n": "Bresco - Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.91,
-      "dy": "10.08%"
+      "dy": "10.30%"
     },
     {
       "t": "BRCR11",
@@ -1941,12 +1869,12 @@
     },
     {
       "t": "BTCI11",
-      "n": "BTCI11",
+      "n": "FII BTG Pactual Credito Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.09,
-      "dy": "12.80%"
+      "dy": "13.52%"
     },
     {
       "t": "BTHF11",
@@ -2058,12 +1986,12 @@
     },
     {
       "t": "CXCI11",
-      "n": "CXCI11",
+      "n": "Fundo de Investimento Imobiliario Caixa Carteira Imobiliaria",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.75,
-      "dy": "14.07%"
+      "dy": "14.88%"
     },
     {
       "t": "CXCO11",
@@ -2121,21 +2049,21 @@
     },
     {
       "t": "EMET11",
-      "n": "EMET11",
+      "n": "Emet Multiestrategia Fundo De Investimento I Mobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.1,
-      "dy": "12.32%"
+      "dy": "13.19%"
     },
     {
       "t": "ERPA11",
-      "n": "ERPA11",
+      "n": "Europa 105 Fundo Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.94,
-      "dy": "8.99%"
+      "dy": "8.85%"
     },
     {
       "t": "EURO11",
@@ -2148,12 +2076,12 @@
     },
     {
       "t": "FAED11",
-      "n": "FAED11",
+      "n": "Fundo de Investimeno Imobiliario FII Anhanguera Educacional Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 1.72,
-      "dy": "13.59%"
+      "dy": "13.46%"
     },
     {
       "t": "FATN11",
@@ -2211,21 +2139,21 @@
     },
     {
       "t": "FLRP11",
-      "n": "FLRP11",
+      "n": "Hedge Floripa Shopping Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.15,
-      "dy": "9.00%"
+      "dy": "9.04%"
     },
     {
       "t": "FVPQ11",
-      "n": "FVPQ11",
+      "n": "Fundo de Investimentos Imobiliario Bamerindus - Via Parque Shopping Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.25,
-      "dy": "7.33%"
+      "dy": "7.47%"
     },
     {
       "t": "FYTO11",
@@ -2238,7 +2166,7 @@
     },
     {
       "t": "GCOI11",
-      "n": "GCOI11",
+      "n": "Galapagos Special Oportunities Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
@@ -2283,12 +2211,12 @@
     },
     {
       "t": "HCTR11",
-      "n": "HCTR11",
+      "n": "Fundo de Investimento Imobiliario Hectare CE",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.18,
-      "dy": "22.45%"
+      "dy": "23.18%"
     },
     {
       "t": "HFOF11",
@@ -2301,12 +2229,12 @@
     },
     {
       "t": "HGBL11",
-      "n": "HGBL11",
+      "n": "Hedge Brasil Logistico Industrial Fundo de Investimento Imobiliario de Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.07,
-      "dy": "9.33%"
+      "dy": "9.41%"
     },
     {
       "t": "HGBS11",
@@ -2337,12 +2265,12 @@
     },
     {
       "t": "HGRE11",
-      "n": "HGRE11",
+      "n": "Patria Escritorios - Fundo de Investimento Imobi liario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.85,
-      "dy": "8.74%"
+      "dy": "9.37%"
     },
     {
       "t": "HGRU11",
@@ -2364,7 +2292,7 @@
     },
     {
       "t": "HJCT11",
-      "n": "HJCT11",
+      "n": "Hedge JHSF Capital Prime Offices Fundo de Investimento Imobiliario de Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
@@ -2418,7 +2346,7 @@
     },
     {
       "t": "HUSI11",
-      "n": "HUSI11",
+      "n": "Husi Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
@@ -2436,12 +2364,12 @@
     },
     {
       "t": "INLG11",
-      "n": "INLG11",
+      "n": "Inter Logistico Fundo De Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.6,
-      "dy": "12.18%"
+      "dy": "12.41%"
     },
     {
       "t": "INRD11",
@@ -2517,12 +2445,12 @@
     },
     {
       "t": "JSRE11",
-      "n": "JSRE11",
+      "n": "JS Real Estate Multigestao-FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.5,
-      "dy": "10.08%"
+      "dy": "10.24%"
     },
     {
       "t": "KEVE11",
@@ -2544,12 +2472,12 @@
     },
     {
       "t": "KIVO11",
-      "n": "KIVO11",
+      "n": "Kilima Volkano Recebiveis Imobiliarios Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.92,
-      "dy": "21.32%"
+      "dy": "21.63%"
     },
     {
       "t": "KLAC",
@@ -2562,21 +2490,21 @@
     },
     {
       "t": "KNRI11",
-      "n": "KNRI11",
+      "n": "Kinea Renda Imobiliaria Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 1.1,
-      "dy": "8.70%"
+      "dy": "8.79%"
     },
     {
       "t": "KORE11",
-      "n": "KORE11",
+      "n": "Kinea Oportunidades Real Estate Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.6,
-      "dy": "10.89%"
+      "dy": "11.54%"
     },
     {
       "t": "KR",
@@ -2652,12 +2580,12 @@
     },
     {
       "t": "NEWU11",
-      "n": "NEWU11",
+      "n": "Newport Renda Urbana Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.7,
-      "dy": "7.37%"
+      "dy": "7.70%"
     },
     {
       "t": "OUJP11",
@@ -2679,12 +2607,12 @@
     },
     {
       "t": "PEMA11",
-      "n": "PEMA11",
+      "n": "Performa Real Estate Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.21,
-      "dy": "10.68%"
+      "dy": "10.66%"
     },
     {
       "t": "PMFO11",
@@ -2697,12 +2625,12 @@
     },
     {
       "t": "PMIS11",
-      "n": "PMIS11",
+      "n": "PARAMIS HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIARIO - FII",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.09,
-      "dy": "15.17%"
+      "dy": "15.56%"
     },
     {
       "t": "PMLL11",
@@ -2715,12 +2643,12 @@
     },
     {
       "t": "PQAG11",
-      "n": "PQAG11",
+      "n": "RB Capital Anhanguera Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.51,
-      "dy": "11.55%"
+      "dy": "11.34%"
     },
     {
       "t": "RBHG11",
@@ -2742,12 +2670,12 @@
     },
     {
       "t": "RBRD11",
-      "n": "RBRD11",
+      "n": "RB Capital Renda II Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.58,
-      "dy": "18.34%"
+      "dy": "18.92%"
     },
     {
       "t": "RBRL11",
@@ -2769,12 +2697,12 @@
     },
     {
       "t": "RECD11",
-      "n": "RECD11",
+      "n": "Rec Fundo De Cri Cotas Amortizaveis - Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.07,
-      "dy": "15.14%"
+      "dy": "14.21%"
     },
     {
       "t": "RECM11",
@@ -2814,21 +2742,21 @@
     },
     {
       "t": "RENV11",
-      "n": "RENV11",
+      "n": "CPV Energia Fundo De Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-05",
       "pag": "2026-11-16",
       "val": 0.08,
-      "dy": "18.43%"
+      "dy": "17.39%"
     },
     {
       "t": "RMBS11",
-      "n": "RMBS11",
+      "n": "REC Master Fundo de CRI Cotas Amortizaveis Investimento Imobiliario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.09,
-      "dy": "15.43%"
+      "dy": "15.74%"
     },
     {
       "t": "RNGO11",
@@ -2877,12 +2805,12 @@
     },
     {
       "t": "SEQR11",
-      "n": "SEQR11",
+      "n": "Sequoia III Renda Imobiliaria Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.6,
-      "dy": "13.48%"
+      "dy": "13.08%"
     },
     {
       "t": "SO",
@@ -2904,12 +2832,12 @@
     },
     {
       "t": "TEPP11",
-      "n": "TEPP11",
+      "n": "Tellus Properties - Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.07,
-      "dy": "12.03%"
+      "dy": "12.63%"
     },
     {
       "t": "TGAR11",
@@ -2931,12 +2859,12 @@
     },
     {
       "t": "TRBL11",
-      "n": "TRBL11",
+      "n": "Fundo de Investimento Imobiliario Tellus Rio Bravo Renda Logidtica FII",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.44,
-      "dy": "11.95%"
+      "dy": "12.34%"
     },
     {
       "t": "TRXB11",
@@ -2949,12 +2877,12 @@
     },
     {
       "t": "TRXF11",
-      "n": "TRXF11",
+      "n": "TRX Real Estate Fundo Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.93,
-      "dy": "19.55%"
+      "dy": "21.42%"
     },
     {
       "t": "TRXY11",
@@ -3012,12 +2940,12 @@
     },
     {
       "t": "URPR11",
-      "n": "URPR11",
+      "n": "URCA Prime Renda Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.3,
-      "dy": "22.32%"
+      "dy": "22.83%"
     },
     {
       "t": "VCRI11",
@@ -3030,12 +2958,12 @@
     },
     {
       "t": "VCRR11",
-      "n": "VCRR11",
+      "n": "Vectis Renda Residencial Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.4,
-      "dy": "8.89%"
+      "dy": "9.24%"
     },
     {
       "t": "VGRH11",
@@ -3075,7 +3003,7 @@
     },
     {
       "t": "VJFD11",
-      "n": "VJFD11",
+      "n": "JFDCAM Fii-JFDM Fundstd Van F",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
@@ -3093,12 +3021,12 @@
     },
     {
       "t": "VSLH11",
-      "n": "VSLH11",
+      "n": "Versalhes Recebiveis Imobiliarios Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-16",
       "val": 0.02,
-      "dy": "18.60%"
+      "dy": "18.32%"
     },
     {
       "t": "VVDI11",
@@ -3156,21 +3084,21 @@
     },
     {
       "t": "XPCI11",
-      "n": "XPCI11",
+      "n": "XP Credito Imobiliario - Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.82,
-      "dy": "12.90%"
+      "dy": "13.33%"
     },
     {
       "t": "XPLG11",
-      "n": "XPLG11",
+      "n": "XP Log Fundo Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-10-30",
       "pag": "2026-11-16",
       "val": 0.82,
-      "dy": "10.75%"
+      "dy": "11.10%"
     },
     {
       "t": "XPSF11",
@@ -3201,12 +3129,12 @@
     },
     {
       "t": "ARTE11",
-      "n": "ARTE11",
+      "n": "Artemis Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-10",
       "pag": "2026-11-17",
       "val": 0.12,
-      "dy": "25.17%"
+      "dy": "25.04%"
     },
     {
       "t": "BG",
@@ -3228,12 +3156,12 @@
     },
     {
       "t": "CCME11",
-      "n": "CCME11",
+      "n": "Canuma Capital Multiestrategia Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-10",
       "pag": "2026-11-17",
       "val": 0.09,
-      "dy": "12.29%"
+      "dy": "12.31%"
     },
     {
       "t": "CHVX34",
@@ -3255,12 +3183,12 @@
     },
     {
       "t": "CXSE3",
-      "n": "CXSE3",
+      "n": "Caixa Seguridade Participacoes SA",
       "tipo": "DIVIDENDO",
       "com": "2026-11-03",
       "pag": "2026-11-17",
       "val": 0.35,
-      "dy": "20.47%"
+      "dy": "22.29%"
     },
     {
       "t": "FPAB11",
@@ -3273,12 +3201,12 @@
     },
     {
       "t": "IBBP11",
-      "n": "IBBP11",
+      "n": "Invista Brazilian Business Park Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-09",
       "pag": "2026-11-17",
       "val": 0.08,
-      "dy": "12.82%"
+      "dy": "12.72%"
     },
     {
       "t": "MCOR34",
@@ -3309,12 +3237,12 @@
     },
     {
       "t": "PSEC11",
-      "n": "PSEC11",
+      "n": "Patria Securities Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-10",
       "pag": "2026-11-17",
       "val": 0.6,
-      "dy": "15.24%"
+      "dy": "15.86%"
     },
     {
       "t": "PSX",
@@ -3849,21 +3777,21 @@
     },
     {
       "t": "BRAP4",
-      "n": "BRAP4",
+      "n": "Bradespar SA Pfd",
       "tipo": "DIVIDENDO",
       "com": "2026-11-11",
       "pag": "2026-11-23",
       "val": 0.1997,
-      "dy": "14.30%"
+      "dy": "14.81%"
     },
     {
       "t": "BRAP4",
-      "n": "BRAP4",
+      "n": "Bradespar SA Pfd",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-11-11",
       "pag": "2026-11-23",
       "val": 0.6438,
-      "dy": "46.10%"
+      "dy": "47.75%"
     },
     {
       "t": "COWC34",
@@ -3876,12 +3804,12 @@
     },
     {
       "t": "DOVL11",
-      "n": "DOVL11",
+      "n": "Dovel Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-12",
       "pag": "2026-11-23",
       "val": 6.61,
-      "dy": "13.60%"
+      "dy": "13.52%"
     },
     {
       "t": "GCRI11",
@@ -3935,7 +3863,7 @@
       "com": "2026-08-21",
       "pag": "2026-11-23",
       "val": 0.6741,
-      "dy": "19.36%"
+      "dy": "19.18%"
     },
     {
       "t": "RCFF11",
@@ -4083,7 +4011,7 @@
     },
     {
       "t": "BVAR11",
-      "n": "BVAR11",
+      "n": "Fundo de Investimento Imobiliário Brasil Varejo - FII",
       "tipo": "Rendimento",
       "com": "2026-11-13",
       "pag": "2026-11-24",
@@ -4101,12 +4029,12 @@
     },
     {
       "t": "CPLG11",
-      "n": "CPLG11",
+      "n": "Capitania Logistica Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-16",
       "pag": "2026-11-24",
       "val": 0.13,
-      "dy": "14.14%"
+      "dy": "14.23%"
     },
     {
       "t": "CPSH11",
@@ -4119,12 +4047,12 @@
     },
     {
       "t": "CPTS11",
-      "n": "CPTS11",
+      "n": "Capitania Securities II Fundo de Investimento Imobiliario Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-16",
       "pag": "2026-11-24",
       "val": 0.09,
-      "dy": "15.58%"
+      "dy": "15.67%"
     },
     {
       "t": "CPUR11",
@@ -4182,7 +4110,7 @@
     },
     {
       "t": "IVBP11",
-      "n": "IVBP11",
+      "n": "Invista Business Park Fundo De Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-16",
       "pag": "2026-11-24",
@@ -4272,12 +4200,12 @@
     },
     {
       "t": "RZAT11",
-      "n": "RZAT11",
+      "n": "Riza Arctium Real Estate Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-16",
       "pag": "2026-11-24",
       "val": 1.0,
-      "dy": "15.89%"
+      "dy": "15.83%"
     },
     {
       "t": "SHPP11",
@@ -4371,12 +4299,12 @@
     },
     {
       "t": "BTLG11",
-      "n": "BTLG11",
+      "n": "BTG Pactual Logistica Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-13",
       "pag": "2026-11-25",
       "val": 0.81,
-      "dy": "9.94%"
+      "dy": "10.04%"
     },
     {
       "t": "CDW",
@@ -4398,7 +4326,7 @@
     },
     {
       "t": "CYLD11",
-      "n": "CYLD11",
+      "n": "Cyrela Desenvolvimento Logistico Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-17",
       "pag": "2026-11-25",
@@ -4434,7 +4362,7 @@
     },
     {
       "t": "ICNE11",
-      "n": "ICNE11",
+      "n": "Icone - Fundo De Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Amortização",
       "com": "2026-11-17",
       "pag": "2026-11-25",
@@ -4443,7 +4371,7 @@
     },
     {
       "t": "ICNE11",
-      "n": "ICNE11",
+      "n": "Icone - Fundo De Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-17",
       "pag": "2026-11-25",
@@ -4461,12 +4389,12 @@
     },
     {
       "t": "MCRE11",
-      "n": "MCRE11",
+      "n": "Maua Capital Real Estate Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-17",
       "pag": "2026-11-25",
       "val": 0.1,
-      "dy": "17.22%"
+      "dy": "18.35%"
     },
     {
       "t": "NEM",
@@ -4479,21 +4407,21 @@
     },
     {
       "t": "RBRX11",
-      "n": "RBRX11",
+      "n": "Patria Plus Multiestrategia Real Estate FII",
       "tipo": "Rendimento",
       "com": "2026-11-16",
       "pag": "2026-11-25",
       "val": 0.08,
-      "dy": "14.14%"
+      "dy": "15.02%"
     },
     {
       "t": "SNCI11",
-      "n": "SNCI11",
+      "n": "Suno Recebiveis Imobiliarios Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-13",
       "pag": "2026-11-25",
       "val": 1.0,
-      "dy": "15.06%"
+      "dy": "15.19%"
     },
     {
       "t": "SNEL11",
@@ -4623,21 +4551,21 @@
     },
     {
       "t": "TAEE4",
-      "n": "TAEE4",
+      "n": "Transmissora Alianca De Energia Eletrica S.A. Pfd",
       "tipo": "DIVIDENDO",
       "com": "2026-08-14",
       "pag": "2026-11-26",
       "val": 0.0803,
-      "dy": "6.95%"
+      "dy": "7.40%"
     },
     {
       "t": "TAEE4",
-      "n": "TAEE4",
+      "n": "Transmissora Alianca De Energia Eletrica S.A. Pfd",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-08-14",
       "pag": "2026-11-26",
       "val": 0.1198,
-      "dy": "10.37%"
+      "dy": "11.04%"
     },
     {
       "t": "TJKB11",
@@ -4650,21 +4578,21 @@
     },
     {
       "t": "VVCR11",
-      "n": "VVCR11",
+      "n": "V2 Recebiveis Imobiliarios Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-18",
       "pag": "2026-11-26",
       "val": 0.08,
-      "dy": "12.00%"
+      "dy": "11.91%"
     },
     {
       "t": "VVRI11",
-      "n": "VVRI11",
+      "n": "V2 Renda Imobiliaria Fundo de Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-11-18",
       "pag": "2026-11-26",
       "val": 0.04,
-      "dy": "6.32%"
+      "dy": "6.15%"
     },
     {
       "t": "YUMR34",
@@ -4803,12 +4731,12 @@
     },
     {
       "t": "VIML11",
-      "n": "VIML11",
+      "n": "Vinci Malls II Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-19",
       "pag": "2026-11-27",
       "val": 0.29,
-      "dy": ""
+      "dy": "6.69%"
     },
     {
       "t": "YUM",
@@ -4929,12 +4857,12 @@
     },
     {
       "t": "EDGA11",
-      "n": "EDGA11",
+      "n": "Fundo De Investimento Imobiliario - FII Edificio Galeria Responsabilidade Limitada Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-23",
       "pag": "2026-11-30",
       "val": 0.06,
-      "dy": "5.62%"
+      "dy": "5.81%"
     },
     {
       "t": "EL",
@@ -4965,12 +4893,12 @@
     },
     {
       "t": "GZIT11",
-      "n": "GZIT11",
+      "n": "Gazit Malls Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-23",
       "pag": "2026-11-30",
       "val": 0.36,
-      "dy": "13.24%"
+      "dy": "13.20%"
     },
     {
       "t": "HUBB",
@@ -4983,7 +4911,7 @@
     },
     {
       "t": "IDUA11",
-      "n": "IDUA11",
+      "n": "Fundo De Investimento Imobiliario De Unidades Autonomas IV",
       "tipo": "Rendimento",
       "com": "2026-11-23",
       "pag": "2026-11-30",
@@ -4992,12 +4920,12 @@
     },
     {
       "t": "LOGG3",
-      "n": "LOGG3",
+      "n": "Log Commercial Properties e Participacoes SA",
       "tipo": "DIVIDENDO",
       "com": "2026-11-13",
       "pag": "2026-11-30",
       "val": 0.9947,
-      "dy": "54.31%"
+      "dy": "59.53%"
     },
     {
       "t": "LYB",
@@ -5118,12 +5046,12 @@
     },
     {
       "t": "BBDC3",
-      "n": "BBDC3",
+      "n": "Banco Bradesco SA",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-11-03",
       "pag": "2026-12-01",
       "val": 0.0172,
-      "dy": "1.42%"
+      "dy": "1.61%"
     },
     {
       "t": "BBDC4",
@@ -5222,7 +5150,7 @@
       "com": "2026-10-30",
       "pag": "2026-12-01",
       "val": 0.0182,
-      "dy": "0.54%"
+      "dy": "0.55%"
     },
     {
       "t": "KEY",
@@ -5370,12 +5298,12 @@
     },
     {
       "t": "RURA11",
-      "n": "RURA11",
+      "n": "Itau Asset Rural Figaro Imobiliario",
       "tipo": "Rendimento",
       "com": "",
       "pag": "2026-12-01",
       "val": 0.1,
-      "dy": "15.77%"
+      "dy": "16.53%"
     },
     {
       "t": "SWK",
@@ -5550,7 +5478,7 @@
     },
     {
       "t": "BPAR3",
-      "n": "BPAR3",
+      "n": "Banco do Estado do Pará S.A",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-11-17",
       "pag": "2026-12-03",
@@ -5604,16 +5532,16 @@
     },
     {
       "t": "ABCP11",
-      "n": "ABCP11",
+      "n": "Fundo de Investimento Imobiliario Grand Plaza Shopping Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-07",
       "val": 0.55,
-      "dy": "9.73%"
+      "dy": "9.96%"
     },
     {
       "t": "AQPA11",
-      "n": "AQPA11",
+      "n": "Arquipeo Fundo De Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-07",
@@ -5640,7 +5568,7 @@
     },
     {
       "t": "BFCC11",
-      "n": "BFCC11",
+      "n": "BFC Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-07",
@@ -5694,12 +5622,12 @@
     },
     {
       "t": "HOSI11",
-      "n": "HOSI11",
+      "n": "Fundo de Investimento Imobiliario Housi",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-07",
       "val": 0.03,
-      "dy": "0.51%"
+      "dy": "0.50%"
     },
     {
       "t": "HSAF11",
@@ -5847,12 +5775,12 @@
     },
     {
       "t": "RZTR11",
-      "n": "RZTR11",
+      "n": "Fundo de Investimento Imobiliario Riza Terrax",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-07",
       "val": 0.85,
-      "dy": "14.78%"
+      "dy": "14.85%"
     },
     {
       "t": "SPDE11",
@@ -5883,12 +5811,12 @@
     },
     {
       "t": "VGRI11",
-      "n": "VGRI11",
+      "n": "Valora Renda Imobiliaria Fundo De Investimento Imobiliario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-07",
       "val": 0.08,
-      "dy": "18.15%"
+      "dy": "18.90%"
     },
     {
       "t": "VPSI11",
@@ -5919,39 +5847,39 @@
     },
     {
       "t": "CAML3",
-      "n": "CAML3",
+      "n": "Camil Alimentos SA",
       "tipo": "DIVIDENDO",
       "com": "2026-11-30",
       "pag": "2026-12-08",
       "val": 0.1906,
-      "dy": "41.89%"
+      "dy": "43.48%"
     },
     {
       "t": "GGRC11",
-      "n": "GGRC11",
+      "n": "Zagros Renda Imobiliaria Fundo de Investimento Imobiliario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-12-01",
       "pag": "2026-12-08",
       "val": 0.1,
-      "dy": "13.99%"
+      "dy": "14.81%"
     },
     {
       "t": "NVHO11",
-      "n": "NVHO11",
+      "n": "Fundo de Investimento Imobiliario Novo Horizonte Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-08",
       "val": 0.09,
-      "dy": "9.00%"
+      "dy": "8.95%"
     },
     {
       "t": "PATC11",
-      "n": "PATC11",
+      "n": "Patria Edificios Corporativos Fundo Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-08",
       "val": 0.09,
-      "dy": "3.13%"
+      "dy": "3.18%"
     },
     {
       "t": "RBLG11",
@@ -6027,12 +5955,12 @@
     },
     {
       "t": "FIIB11",
-      "n": "FIIB11",
+      "n": "Fundo de Investimento Industrial do Brasil Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-10",
       "val": 3.6,
-      "dy": "10.29%"
+      "dy": "10.38%"
     },
     {
       "t": "GRUL11",
@@ -6072,12 +6000,12 @@
     },
     {
       "t": "KFEN11",
-      "n": "KFEN11",
+      "n": "Kinea Fenix Fundo de Investimento Imobiliario Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-10",
       "val": 10.12,
-      "dy": "11.04%"
+      "dy": "14.63%"
     },
     {
       "t": "KNHF11",
@@ -6117,12 +6045,12 @@
     },
     {
       "t": "REDE3",
-      "n": "REDE3",
+      "n": "Rede Energia S.A.",
       "tipo": "DIVIDENDO",
       "com": "2026-11-13",
       "pag": "2026-12-10",
       "val": 0.0545,
-      "dy": "12.72%"
+      "dy": "12.63%"
     },
     {
       "t": "RPRI11",
@@ -6144,12 +6072,12 @@
     },
     {
       "t": "TMPS11",
-      "n": "TMPS11",
+      "n": "Itau Tempus Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-10",
       "val": 0.62,
-      "dy": "11.03%"
+      "dy": "11.83%"
     },
     {
       "t": "VCJR11",
@@ -6171,12 +6099,12 @@
     },
     {
       "t": "ALMI11",
-      "n": "ALMI11",
+      "n": "Fundo de Investimento Imobiliario Torre Almirante Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-11",
       "val": 8.33,
-      "dy": "16.39%"
+      "dy": "16.66%"
     },
     {
       "t": "HABT11",
@@ -6207,12 +6135,12 @@
     },
     {
       "t": "KNHY11",
-      "n": "KNHY11",
+      "n": "Kinea High Yield CRI Fundo De Investimento Imobiliario - FII",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-11",
       "val": 1.05,
-      "dy": "13.51%"
+      "dy": "13.94%"
     },
     {
       "t": "KNIP11",
@@ -6234,12 +6162,12 @@
     },
     {
       "t": "ZAVC11",
-      "n": "ZAVC11",
+      "n": "Zavit Credito Imobiliario - Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-11",
       "val": 0.13,
-      "dy": "16.96%"
+      "dy": "17.35%"
     },
     {
       "t": "ZAVI11",
@@ -6261,21 +6189,21 @@
     },
     {
       "t": "ATSA11",
-      "n": "ATSA11",
+      "n": "CSHG Atrium Shopping Santo Andre Fundo de Investimento Imobiliario-FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.2,
-      "dy": "3.96%"
+      "dy": "3.97%"
     },
     {
       "t": "AZPL11",
-      "n": "AZPL11",
+      "n": "AZ Quest Panorama Logistica Fundo De Investimento Imobiliario Renda",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.08,
-      "dy": "12.97%"
+      "dy": "12.66%"
     },
     {
       "t": "BBFO11",
@@ -6306,21 +6234,21 @@
     },
     {
       "t": "BNFS11",
-      "n": "BNFS11",
+      "n": "Banrisul Novas Fronteiras Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.4,
-      "dy": "14.64%"
+      "dy": "14.49%"
     },
     {
       "t": "BRCO11",
-      "n": "BRCO11",
+      "n": "Bresco - Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.91,
-      "dy": "10.08%"
+      "dy": "10.30%"
     },
     {
       "t": "BTML11",
@@ -6405,21 +6333,21 @@
     },
     {
       "t": "FLRP11",
-      "n": "FLRP11",
+      "n": "Hedge Floripa Shopping Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.15,
-      "dy": "9.00%"
+      "dy": "9.04%"
     },
     {
       "t": "FVPQ11",
-      "n": "FVPQ11",
+      "n": "Fundo de Investimentos Imobiliario Bamerindus - Via Parque Shopping Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.25,
-      "dy": "7.33%"
+      "dy": "7.47%"
     },
     {
       "t": "GTWR11",
@@ -6441,12 +6369,12 @@
     },
     {
       "t": "HGBL11",
-      "n": "HGBL11",
+      "n": "Hedge Brasil Logistico Industrial Fundo de Investimento Imobiliario de Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.07,
-      "dy": "9.33%"
+      "dy": "9.41%"
     },
     {
       "t": "HGBS11",
@@ -6477,12 +6405,12 @@
     },
     {
       "t": "HGRE11",
-      "n": "HGRE11",
+      "n": "Patria Escritorios - Fundo de Investimento Imobi liario - Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.85,
-      "dy": "8.74%"
+      "dy": "9.37%"
     },
     {
       "t": "HGRU11",
@@ -6504,7 +6432,7 @@
     },
     {
       "t": "HJCT11",
-      "n": "HJCT11",
+      "n": "Hedge JHSF Capital Prime Offices Fundo de Investimento Imobiliario de Responsabilidade Limitada",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
@@ -6549,7 +6477,7 @@
     },
     {
       "t": "HUSI11",
-      "n": "HUSI11",
+      "n": "Husi Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
@@ -6567,12 +6495,12 @@
     },
     {
       "t": "INLG11",
-      "n": "INLG11",
+      "n": "Inter Logistico Fundo De Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.6,
-      "dy": "12.18%"
+      "dy": "12.41%"
     },
     {
       "t": "ITIT11",
@@ -6612,12 +6540,12 @@
     },
     {
       "t": "JSRE11",
-      "n": "JSRE11",
+      "n": "JS Real Estate Multigestao-FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.5,
-      "dy": "10.08%"
+      "dy": "10.24%"
     },
     {
       "t": "KEVE11",
@@ -6639,21 +6567,21 @@
     },
     {
       "t": "KNRI11",
-      "n": "KNRI11",
+      "n": "Kinea Renda Imobiliaria Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 1.1,
-      "dy": "8.70%"
+      "dy": "8.79%"
     },
     {
       "t": "KORE11",
-      "n": "KORE11",
+      "n": "Kinea Oportunidades Real Estate Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.6,
-      "dy": "10.89%"
+      "dy": "11.54%"
     },
     {
       "t": "MFII11",
@@ -6684,30 +6612,30 @@
     },
     {
       "t": "NEWU11",
-      "n": "NEWU11",
+      "n": "Newport Renda Urbana Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.7,
-      "dy": "7.37%"
+      "dy": "7.70%"
     },
     {
       "t": "PEMA11",
-      "n": "PEMA11",
+      "n": "Performa Real Estate Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.27,
-      "dy": "13.73%"
+      "dy": "13.70%"
     },
     {
       "t": "PMIS11",
-      "n": "PMIS11",
+      "n": "PARAMIS HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIARIO - FII",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.09,
-      "dy": "15.17%"
+      "dy": "15.56%"
     },
     {
       "t": "PMLL11",
@@ -6720,12 +6648,12 @@
     },
     {
       "t": "PQAG11",
-      "n": "PQAG11",
+      "n": "RB Capital Anhanguera Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.51,
-      "dy": "11.55%"
+      "dy": "11.34%"
     },
     {
       "t": "RBHG11",
@@ -6756,12 +6684,12 @@
     },
     {
       "t": "RBRD11",
-      "n": "RBRD11",
+      "n": "RB Capital Renda II Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.58,
-      "dy": "18.34%"
+      "dy": "18.92%"
     },
     {
       "t": "RBRL11",
@@ -6774,12 +6702,12 @@
     },
     {
       "t": "RECD11",
-      "n": "RECD11",
+      "n": "Rec Fundo De Cri Cotas Amortizaveis - Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.16,
-      "dy": "34.59%"
+      "dy": "32.49%"
     },
     {
       "t": "RNGO11",
@@ -6819,12 +6747,12 @@
     },
     {
       "t": "TEPP11",
-      "n": "TEPP11",
+      "n": "Tellus Properties - Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.07,
-      "dy": "12.03%"
+      "dy": "12.63%"
     },
     {
       "t": "TGAR11",
@@ -6837,12 +6765,12 @@
     },
     {
       "t": "TRBL11",
-      "n": "TRBL11",
+      "n": "Fundo de Investimento Imobiliario Tellus Rio Bravo Renda Logidtica FII",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.44,
-      "dy": "11.95%"
+      "dy": "12.34%"
     },
     {
       "t": "TRXB11",
@@ -6855,12 +6783,12 @@
     },
     {
       "t": "TRXF11",
-      "n": "TRXF11",
+      "n": "TRX Real Estate Fundo Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.93,
-      "dy": "19.55%"
+      "dy": "21.42%"
     },
     {
       "t": "TRXY11",
@@ -6900,12 +6828,12 @@
     },
     {
       "t": "URPR11",
-      "n": "URPR11",
+      "n": "URCA Prime Renda Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.3,
-      "dy": "22.32%"
+      "dy": "22.83%"
     },
     {
       "t": "VCRI11",
@@ -6918,12 +6846,12 @@
     },
     {
       "t": "VCRR11",
-      "n": "VCRR11",
+      "n": "Vectis Renda Residencial Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.44,
-      "dy": "9.78%"
+      "dy": "10.16%"
     },
     {
       "t": "VGRH11",
@@ -6963,7 +6891,7 @@
     },
     {
       "t": "VJFD11",
-      "n": "VJFD11",
+      "n": "JFDCAM Fii-JFDM Fundstd Van F",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
@@ -7008,21 +6936,21 @@
     },
     {
       "t": "XPCI11",
-      "n": "XPCI11",
+      "n": "XP Credito Imobiliario - Fundo De Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.85,
-      "dy": "13.37%"
+      "dy": "13.82%"
     },
     {
       "t": "XPLG11",
-      "n": "XPLG11",
+      "n": "XP Log Fundo Investimento Imobiliario FII",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-14",
       "val": 0.82,
-      "dy": "10.75%"
+      "dy": "11.10%"
     },
     {
       "t": "XPSF11",
@@ -7116,12 +7044,12 @@
     },
     {
       "t": "KIVO11",
-      "n": "KIVO11",
+      "n": "Kilima Volkano Recebiveis Imobiliarios Fundo de Investimento Imobiliario",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-15",
       "val": 0.92,
-      "dy": "21.32%"
+      "dy": "21.63%"
     },
     {
       "t": "RBFM11",
@@ -7179,21 +7107,21 @@
     },
     {
       "t": "VIVT3",
-      "n": "VIVT3",
+      "n": "Telefonica Brasil S.A.",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-03-25",
       "pag": "2026-12-15",
       "val": 0.0626,
-      "dy": "2.15%"
+      "dy": "2.16%"
     },
     {
       "t": "VRTA11",
-      "n": "VRTA11",
+      "n": "Fator Verita Fundo de Investimento Imobiliario - FII Cotas",
       "tipo": "Rendimento",
       "com": "2026-11-30",
       "pag": "2026-12-15",
       "val": 0.85,
-      "dy": "15.08%"
+      "dy": "16.09%"
     },
     {
       "t": "VRTM11",
@@ -7305,12 +7233,12 @@
     },
     {
       "t": "RBIR11",
-      "n": "RBIR11",
+      "n": "RB Capital Desenvolvimento Residencial IV Fundo de Investimento Imobiliario - FII",
       "tipo": "Amortização",
       "com": "2026-10-30",
       "pag": "2026-12-18",
       "val": 5.89,
-      "dy": "110.49%"
+      "dy": "115.68%"
     },
     {
       "t": "RSPD11",
@@ -7391,7 +7319,7 @@
       "com": "2026-08-21",
       "pag": "2026-12-21",
       "val": 0.2025,
-      "dy": "5.82%"
+      "dy": "5.76%"
     },
     {
       "t": "PETR4",
@@ -7400,7 +7328,7 @@
       "com": "2026-08-21",
       "pag": "2026-12-21",
       "val": 0.4716,
-      "dy": "13.55%"
+      "dy": "13.42%"
     },
     {
       "t": "HUCG11",
@@ -7476,66 +7404,66 @@
     },
     {
       "t": "BALM3",
-      "n": "BALM3",
+      "n": "Baumer SA",
       "tipo": "DIVIDENDO",
       "com": "2026-04-30",
       "pag": "2026-12-30",
       "val": 0.82,
-      "dy": "44.71%"
+      "dy": "44.73%"
     },
     {
       "t": "BALM4",
-      "n": "BALM4",
+      "n": "Baumer SA BALM Non-Cum Perp Pfd Registered Shs",
       "tipo": "DIVIDENDO",
       "com": "2026-04-30",
       "pag": "2026-12-30",
       "val": 0.82,
-      "dy": "59.42%"
+      "dy": "58.22%"
     },
     {
       "t": "CLSC3",
-      "n": "CLSC3",
+      "n": "Centrais Eletricas de Santa Catarina S.A.",
       "tipo": "DIVIDENDO",
       "com": "2026-04-30",
       "pag": "2026-12-30",
       "val": 0.6332,
-      "dy": "4.66%"
+      "dy": "4.81%"
     },
     {
       "t": "CLSC3",
-      "n": "CLSC3",
+      "n": "Centrais Eletricas de Santa Catarina S.A.",
       "tipo": "JRS CAP PROPRIO",
       "com": "2025-06-25",
       "pag": "2026-12-30",
       "val": 0.7177,
-      "dy": "5.28%"
+      "dy": "5.46%"
     },
     {
       "t": "CLSC3",
-      "n": "CLSC3",
+      "n": "Centrais Eletricas de Santa Catarina S.A.",
       "tipo": "JRS CAP PROPRIO",
       "com": "2025-03-26",
       "pag": "2026-12-30",
       "val": 0.7355,
-      "dy": "5.41%"
+      "dy": "5.59%"
     },
     {
       "t": "CLSC3",
-      "n": "CLSC3",
+      "n": "Centrais Eletricas de Santa Catarina S.A.",
       "tipo": "JRS CAP PROPRIO",
       "com": "2025-09-24",
       "pag": "2026-12-30",
       "val": 0.9154,
-      "dy": "6.73%"
+      "dy": "6.96%"
     },
     {
       "t": "CLSC3",
-      "n": "CLSC3",
+      "n": "Centrais Eletricas de Santa Catarina S.A.",
       "tipo": "JRS CAP PROPRIO",
       "com": "2025-12-17",
       "pag": "2026-12-30",
       "val": 1.1065,
-      "dy": "8.14%"
+      "dy": "8.41%"
     },
     {
       "t": "CLSC4",
@@ -7593,16 +7521,16 @@
     },
     {
       "t": "CMIG4",
-      "n": "CMIG4",
+      "n": "Companhia Energetica de Minas Gerais SA Pfd",
       "tipo": "DIVIDENDO",
       "com": "2026-04-30",
       "pag": "2026-12-30",
       "val": 0.1182,
-      "dy": "12.53%"
+      "dy": "12.56%"
     },
     {
       "t": "DESK3",
-      "n": "DESK3",
+      "n": "Desktop SA",
       "tipo": "DIVIDENDO",
       "com": "2026-04-29",
       "pag": "2026-12-30",
@@ -7611,12 +7539,12 @@
     },
     {
       "t": "EQTL3",
-      "n": "EQTL3",
+      "n": "Equatorial S.A.",
       "tipo": "JRS CAP PROPRIO",
       "com": "2025-12-29",
       "pag": "2026-12-30",
       "val": 0.1333,
-      "dy": "4.16%"
+      "dy": "4.44%"
     },
     {
       "t": "MDNE3",
@@ -7629,21 +7557,21 @@
     },
     {
       "t": "MULT3",
-      "n": "MULT3",
+      "n": "Multiplan Empreendimentos Imobiliarios SA",
       "tipo": "JRS CAP PROPRIO",
       "com": "2025-12-29",
       "pag": "2026-12-30",
       "val": 0.3065,
-      "dy": "12.22%"
+      "dy": "12.72%"
     },
     {
       "t": "RDOR3",
-      "n": "RDOR3",
+      "n": "Rede D'Or Sao Luiz SA",
       "tipo": "DIVIDENDO",
       "com": "2025-12-18",
       "pag": "2026-12-30",
       "val": 0.9517,
-      "dy": "28.86%"
+      "dy": "29.94%"
     },
     {
       "t": "TEND3",
@@ -7728,21 +7656,21 @@
     },
     {
       "t": "CEEB5",
-      "n": "CEEB5",
+      "n": "Companhia de Electricidade do Estado da Bahia - COELBA Pfd A",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-06-24",
       "pag": "2026-12-31",
       "val": 0.4965,
-      "dy": "15.68%"
+      "dy": "16.50%"
     },
     {
       "t": "CEEB5",
-      "n": "CEEB5",
+      "n": "Companhia de Electricidade do Estado da Bahia - COELBA Pfd A",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-03-10",
       "pag": "2026-12-31",
       "val": 0.4997,
-      "dy": "15.78%"
+      "dy": "16.61%"
     },
     {
       "t": "CMIN3",
@@ -7773,7 +7701,7 @@
     },
     {
       "t": "COCE3",
-      "n": "COCE3",
+      "n": "Companhia Energetica do Ceara-COELCE",
       "tipo": "DIVIDENDO",
       "com": "2026-04-29",
       "pag": "2026-12-31",
@@ -7791,12 +7719,12 @@
     },
     {
       "t": "CPFE3",
-      "n": "CPFE3",
+      "n": "CPFL Energia S.A.",
       "tipo": "DIVIDENDO",
       "com": "2026-04-29",
       "pag": "2026-12-31",
       "val": 3.7315,
-      "dy": "98.94%"
+      "dy": "104.06%"
     },
     {
       "t": "CURY3",
@@ -7836,30 +7764,30 @@
     },
     {
       "t": "EKTR4",
-      "n": "EKTR4",
+      "n": "Elektro Redes S.A. Pfd Shs",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-06-24",
       "pag": "2026-12-31",
       "val": 0.1384,
-      "dy": "4.61%"
+      "dy": "4.77%"
     },
     {
       "t": "EKTR4",
-      "n": "EKTR4",
+      "n": "Elektro Redes S.A. Pfd Shs",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-03-10",
       "pag": "2026-12-31",
       "val": 0.1635,
-      "dy": "5.45%"
+      "dy": "5.64%"
     },
     {
       "t": "EKTR4",
-      "n": "EKTR4",
+      "n": "Elektro Redes S.A. Pfd Shs",
       "tipo": "DIVIDENDO",
       "com": "2026-04-10",
       "pag": "2026-12-31",
       "val": 1.0549,
-      "dy": "35.16%"
+      "dy": "36.38%"
     },
     {
       "t": "FIGE3",
@@ -7881,30 +7809,30 @@
     },
     {
       "t": "GEPA3",
-      "n": "GEPA3",
+      "n": "Rio Paranapanema Energia SA",
       "tipo": "DIVIDENDO",
       "com": "2026-04-30",
       "pag": "2026-12-31",
       "val": 0.2409,
-      "dy": "9.33%"
+      "dy": "8.50%"
     },
     {
       "t": "GEPA3",
-      "n": "GEPA3",
+      "n": "Rio Paranapanema Energia SA",
       "tipo": "DIVIDENDO",
       "com": "2025-12-29",
       "pag": "2026-12-31",
       "val": 1.0497,
-      "dy": "40.63%"
+      "dy": "37.05%"
     },
     {
       "t": "GEPA3",
-      "n": "GEPA3",
+      "n": "Rio Paranapanema Energia SA",
       "tipo": "DIVIDENDO",
       "com": "2025-12-29",
       "pag": "2026-12-31",
       "val": 1.7401,
-      "dy": "67.36%"
+      "dy": "61.42%"
     },
     {
       "t": "GEPA4",
@@ -8015,15 +7943,6 @@
       "dy": "37.11%"
     },
     {
-      "t": "SBFG3",
-      "n": "SBFG3",
-      "tipo": "DIVIDENDO",
-      "com": "2026-04-24",
-      "pag": "2026-12-31",
-      "val": 0.5429,
-      "dy": "128.75%"
-    },
-    {
       "t": "SUZB3",
       "n": "SUZB3",
       "tipo": "DIVIDENDO",
@@ -8052,21 +7971,21 @@
     },
     {
       "t": "ALUP11",
-      "n": "ALUP11",
+      "n": "Alupar Investimento SA Unit Cons of 1 Sh + 2 Pfd Shs",
       "tipo": "DIVIDENDO",
       "com": "2026-11-12",
       "pag": "2027-01-04",
       "val": 0.21,
-      "dy": "7.30%"
+      "dy": "7.43%"
     },
     {
       "t": "ALUP3",
-      "n": "ALUP3",
+      "n": "Alupar Investimento SA",
       "tipo": "DIVIDENDO",
       "com": "2026-11-12",
       "pag": "2027-01-04",
       "val": 0.07,
-      "dy": "6.75%"
+      "dy": "7.08%"
     },
     {
       "t": "ALUP4",
@@ -8079,12 +7998,12 @@
     },
     {
       "t": "BBDC3",
-      "n": "BBDC3",
+      "n": "Banco Bradesco SA",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-12-01",
       "pag": "2027-01-04",
       "val": 0.0172,
-      "dy": "1.42%"
+      "dy": "1.61%"
     },
     {
       "t": "BBDC4",
@@ -8115,12 +8034,12 @@
     },
     {
       "t": "ITSA3",
-      "n": "ITSA3",
+      "n": "Itausa SA",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-11-30",
       "pag": "2027-01-04",
       "val": 0.0242,
-      "dy": "2.05%"
+      "dy": "2.14%"
     },
     {
       "t": "ITSA4",
@@ -8147,7 +8066,7 @@
       "com": "2026-11-30",
       "pag": "2027-01-04",
       "val": 0.0182,
-      "dy": "0.54%"
+      "dy": "0.55%"
     },
     {
       "t": "SMFT3",
@@ -8223,21 +8142,21 @@
     },
     {
       "t": "TAEE4",
-      "n": "TAEE4",
+      "n": "Transmissora Alianca De Energia Eletrica S.A. Pfd",
       "tipo": "DIVIDENDO",
       "com": "2026-11-16",
       "pag": "2027-01-27",
       "val": 0.352,
-      "dy": "30.48%"
+      "dy": "32.44%"
     },
     {
       "t": "BBDC3",
-      "n": "BBDC3",
+      "n": "Banco Bradesco SA",
       "tipo": "JRS CAP PROPRIO",
       "com": "2026-07-03",
       "pag": "2027-01-29",
       "val": 0.3154,
-      "dy": "26.08%"
+      "dy": "29.48%"
     },
     {
       "t": "BBDC4",

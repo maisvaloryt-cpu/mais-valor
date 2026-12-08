@@ -1,11 +1,11 @@
 {
-  "updated_at": "04/12/2026 23:43",
+  "updated_at": "08/12/2026 03:56",
   "cdi": {
     "diario": 0.050788,
     "anual": 13.65,
     "historico": [],
     "acumulado": [],
-    "stale": true
+    "stale": false
   },
   "selic": {
     "diario": 0.050788,
@@ -19,8 +19,8 @@
     "stale": false
   },
   "poupanca": {
-    "mensal": 0.6696,
-    "anual": 8.34,
-    "stale": true
+    "mensal": 0.6103,
+    "anual": 7.57,
+    "stale": false
   }
 }
