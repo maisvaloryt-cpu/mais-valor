@@ -1,5 +1,5 @@
 {
-  "updated_at": "08/12/2026 17:14",
+  "updated_at": "08/12/2026 17:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 167403.67,
-      "changePct": -0.0087,
+      "price": 167754.11,
+      "changePct": -0.0066,
       "high": 168823.88,
       "low": 166411.31
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3560.87,
-      "changePct": -0.0066,
+      "price": 3563.57,
+      "changePct": -0.0058,
       "high": 3584.54,
       "low": 3554.77
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11679.11,
-      "changePct": -0.0083,
+      "price": 11695.64,
+      "changePct": -0.0069,
       "high": 11773.76,
       "low": 11594.73
     },
@@ -1188,8 +1188,8 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7261.63,
-      "changePct": 0.0054,
+      "price": 7262.73,
+      "changePct": 0.005600000000000001,
       "high": 7270.1,
       "low": 7204.89
     },
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24043.96,
-      "changePct": 0.0091,
+      "price": 24031.1,
+      "changePct": 0.0086,
       "high": 24086.85,
       "low": 23804.6
     },
@@ -1208,9 +1208,9 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 50739.36,
-      "changePct": 0.0063,
-      "high": 50764.78,
+      "price": 50759.69,
+      "changePct": 0.0067,
+      "high": 50769.45,
       "low": 50262.12
     },
     {
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2715.84,
-      "changePct": -0.0034999999999999996,
+      "price": 2717.55,
+      "changePct": -0.0028000000000000004,
       "high": 2730.8,
       "low": 2702.95
     },
