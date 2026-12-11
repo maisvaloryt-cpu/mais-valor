@@ -1,5 +1,5 @@
 {
-  "updated_at": "11/12/2026 11:14",
+  "updated_at": "11/12/2026 11:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165907.95,
-      "changePct": 0.0021,
+      "price": 166278.31,
+      "changePct": 0.0043,
       "high": 166708.98,
       "low": 165613.44
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3531.65,
-      "changePct": 0.0048,
+      "price": 3528.11,
+      "changePct": 0.0038,
       "high": 3543.82,
       "low": 3515.94
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11634.27,
-      "changePct": 0.0027,
+      "price": 11662.62,
+      "changePct": 0.0052,
       "high": 11710.94,
       "low": 11603.11
     },
@@ -1188,30 +1188,30 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7046.57,
-      "changePct": -0.0291,
-      "high": 7266.13,
-      "low": 7038.67
+      "price": 7048.44,
+      "changePct": 0.0003,
+      "high": 7069.94,
+      "low": 7035.73
     },
     {
       "ticker": "INDEXNASDAQ:.IXIC",
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 23334.34,
-      "changePct": -0.030299999999999997,
-      "high": 24194.92,
-      "low": 23303.29
+      "price": 23331.52,
+      "changePct": -0.0001,
+      "high": 23472.72,
+      "low": 23297.6
     },
     {
       "ticker": "INDEXDJX:.DJI",
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 49148.59,
-      "changePct": 0,
-      "high": null,
-      "low": null
+      "price": 49170.01,
+      "changePct": 0.0004,
+      "high": 49262.67,
+      "low": 48968.95
     },
     {
       "ticker": "INDEXRUSSELL:RUT",
@@ -1238,8 +1238,8 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 10752.05,
-      "changePct": -0.0115,
+      "price": 10755.95,
+      "changePct": -0.011200000000000002,
       "high": 10877.42,
       "low": 10665.62
     },
@@ -1248,8 +1248,8 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25167.61,
-      "changePct": -0.0171,
+      "price": 25188.01,
+      "changePct": -0.0163,
       "high": 25263.07,
       "low": 24890.77
     },
