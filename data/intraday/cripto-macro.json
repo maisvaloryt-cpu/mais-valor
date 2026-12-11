@@ -1,5 +1,5 @@
 {
-  "updated_at": "11/12/2026 15:14",
+  "updated_at": "11/12/2026 15:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165309.94,
-      "changePct": -0.0015,
+      "price": 165434.56,
+      "changePct": -0.0008,
       "high": 166708.98,
       "low": 165147.7
     },
@@ -1138,10 +1138,10 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3504.68,
-      "changePct": -0.0029,
+      "price": 3502.92,
+      "changePct": -0.0034000000000000002,
       "high": 3543.82,
-      "low": 3503.9
+      "low": 3502.4
     },
     {
       "ticker": "INDEXBVMF:SMLL",
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11582.14,
-      "changePct": -0.0018,
+      "price": 11584.11,
+      "changePct": -0.0016,
       "high": 11710.94,
       "low": 11568.09
     },
@@ -1188,8 +1188,8 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7111.31,
-      "changePct": 0.0092,
+      "price": 7107.81,
+      "changePct": 0.0087,
       "high": 7124.74,
       "low": 7029.13
     },
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 23676.15,
-      "changePct": 0.0146,
+      "price": 23677.4,
+      "changePct": 0.0147,
       "high": 23717.39,
       "low": 23278.07
     },
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 49335.87,
-      "changePct": 0.0038,
+      "price": 49306.12,
+      "changePct": 0.0032,
       "high": 49501.76,
       "low": 48968.95
     },
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2665.31,
-      "changePct": 0.0046,
+      "price": 2663.02,
+      "changePct": 0.0038,
       "high": 2673.53,
       "low": 2636.4
     },
