@@ -1,5 +1,5 @@
 {
-  "updated_at": "14/12/2026 16:14",
+  "updated_at": "14/12/2026 16:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 163615.3,
-      "changePct": -0.009399999999999999,
+      "price": 163754.83,
+      "changePct": -0.0086,
       "high": 165145.05,
       "low": 163294.22
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3500.79,
-      "changePct": -0.0016,
+      "price": 3499.41,
+      "changePct": -0.002,
       "high": 3513.63,
       "low": 3489.95
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11517.55,
-      "changePct": -0.0052,
+      "price": 11528.59,
+      "changePct": -0.0043,
       "high": 11578.97,
       "low": 11474.49
     },
@@ -1188,7 +1188,7 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7034.47,
+      "price": 7034.08,
       "changePct": -0.0045000000000000005,
       "high": 7126.6,
       "low": 7002.79
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 23517.05,
-      "changePct": -0.003,
+      "price": 23526.3,
+      "changePct": -0.0026,
       "high": 23914.22,
       "low": 23382.53
     },
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 48744.01,
-      "changePct": -0.0051,
+      "price": 48747.4,
+      "changePct": -0.005,
       "high": 49144.18,
       "low": 48560.85
     },
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2634.38,
-      "changePct": -0.0045000000000000005,
+      "price": 2632.04,
+      "changePct": -0.0053,
       "high": 2670.14,
       "low": 2626.29
     },
