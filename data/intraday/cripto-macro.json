@@ -1,5 +1,5 @@
 {
-  "updated_at": "15/12/2026 16:44",
+  "updated_at": "15/12/2026 17:14",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,20 +1128,20 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 163323.27,
-      "changePct": -0.0014000000000000002,
+      "price": 163023.44,
+      "changePct": -0.0032,
       "high": 164703.34,
-      "low": 163017.34
+      "low": 162858.94
     },
     {
       "ticker": "INDEXBVMF:IFIX",
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3471.68,
-      "changePct": -0.0101,
+      "price": 3465.61,
+      "changePct": -0.011899999999999999,
       "high": 3509.5,
-      "low": 3469.06
+      "low": 3464.99
     },
     {
       "ticker": "INDEXBVMF:SMLL",
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11479.86,
-      "changePct": -0.0039000000000000003,
+      "price": 11454.26,
+      "changePct": -0.0062,
       "high": 11558.19,
-      "low": 11451.75
+      "low": 11445.59
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1188,8 +1188,8 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 6946.18,
-      "changePct": -0.0055000000000000005,
+      "price": 6941.27,
+      "changePct": -0.0062,
       "high": 7025.14,
       "low": 6920.85
     },
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 23327.31,
-      "changePct": 0.0008,
+      "price": 23302.92,
+      "changePct": -0.0003,
       "high": 23543.52,
       "low": 23211.53
     },
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 47952.47,
-      "changePct": -0.0113,
+      "price": 47956.03,
+      "changePct": -0.011200000000000002,
       "high": 48714.05,
       "low": 47805.42
     },
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2608.23,
-      "changePct": -0.004699999999999999,
+      "price": 2605.29,
+      "changePct": -0.0058,
       "high": 2632.69,
       "low": 2603.8
     },
