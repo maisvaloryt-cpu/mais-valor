@@ -1,5 +1,5 @@
 {
-  "updated_at": "17/12/2026 14:44",
+  "updated_at": "17/12/2026 15:14",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165114.98,
-      "changePct": 0.0092,
+      "price": 165074.64,
+      "changePct": 0.009000000000000001,
       "high": 165829.3,
       "low": 163644.16
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3426.71,
-      "changePct": -0.0077,
+      "price": 3427.08,
+      "changePct": -0.0076,
       "high": 3466.92,
       "low": 3417.11
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11647.07,
-      "changePct": 0.0079,
+      "price": 11650.96,
+      "changePct": 0.008199999999999999,
       "high": 11703.25,
       "low": 11555.87
     },
@@ -1188,9 +1188,9 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7171.26,
-      "changePct": 0.028300000000000002,
-      "high": 7173.73,
+      "price": 7179.49,
+      "changePct": 0.029500000000000002,
+      "high": 7181.76,
       "low": 7055.47
     },
     {
@@ -1198,9 +1198,9 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24313.44,
-      "changePct": 0.0369,
-      "high": 24323.88,
+      "price": 24346.87,
+      "changePct": 0.0383,
+      "high": 24362.54,
       "low": 23860.51
     },
     {
@@ -1208,9 +1208,9 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 48869.67,
-      "changePct": 0.0199,
-      "high": 48875.11,
+      "price": 48880.44,
+      "changePct": 0.020099999999999996,
+      "high": 48916.87,
       "low": 48154.67
     },
     {
@@ -1218,9 +1218,9 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2661.73,
-      "changePct": 0.021099999999999997,
-      "high": 2663.7,
+      "price": 2664.81,
+      "changePct": 0.0223,
+      "high": 2665.25,
       "low": 2620.11
     },
     {
