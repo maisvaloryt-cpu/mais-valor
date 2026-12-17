@@ -1,5 +1,5 @@
 {
-  "updated_at": "17/12/2026 14:14",
+  "updated_at": "17/12/2026 14:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165095.81,
-      "changePct": 0.0091,
+      "price": 165114.98,
+      "changePct": 0.0092,
       "high": 165829.3,
       "low": 163644.16
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3423.37,
-      "changePct": -0.0087,
+      "price": 3426.71,
+      "changePct": -0.0077,
       "high": 3466.92,
       "low": 3417.11
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11650.69,
-      "changePct": 0.008199999999999999,
+      "price": 11647.07,
+      "changePct": 0.0079,
       "high": 11703.25,
       "low": 11555.87
     },
@@ -1188,8 +1188,8 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7163.08,
-      "changePct": 0.0271,
+      "price": 7171.26,
+      "changePct": 0.028300000000000002,
       "high": 7173.73,
       "low": 7055.47
     },
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24277.57,
-      "changePct": 0.0354,
+      "price": 24313.44,
+      "changePct": 0.0369,
       "high": 24323.88,
       "low": 23860.51
     },
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 48792.54,
-      "changePct": 0.0183,
+      "price": 48869.67,
+      "changePct": 0.0199,
       "high": 48875.11,
       "low": 48154.67
     },
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2662.59,
-      "changePct": 0.021400000000000002,
+      "price": 2661.73,
+      "changePct": 0.021099999999999997,
       "high": 2663.7,
       "low": 2620.11
     },
@@ -1248,8 +1248,8 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25170.92,
-      "changePct": 0.013999999999999999,
+      "price": 25175.51,
+      "changePct": 0.014199999999999999,
       "high": 25196.85,
       "low": 25003.9
     },
