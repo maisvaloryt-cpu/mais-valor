@@ -1,5 +1,5 @@
 {
-  "updated_at": "17/12/2026 16:44",
+  "updated_at": "17/12/2026 17:14",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165150.23,
-      "changePct": 0.009399999999999999,
+      "price": 165239.83,
+      "changePct": 0.01,
       "high": 165829.3,
       "low": 163644.16
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3432.32,
-      "changePct": -0.0060999999999999995,
+      "price": 3431.61,
+      "changePct": -0.0063,
       "high": 3466.92,
       "low": 3417.11
     },
@@ -1188,9 +1188,9 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7178.51,
-      "changePct": 0.029300000000000003,
-      "high": 7186.72,
+      "price": 7191.77,
+      "changePct": 0.031200000000000002,
+      "high": 7193.9,
       "low": 7055.47
     },
     {
@@ -1198,9 +1198,9 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24381.89,
-      "changePct": 0.0398,
-      "high": 24387.11,
+      "price": 24412.78,
+      "changePct": 0.041100000000000005,
+      "high": 24412.78,
       "low": 23860.51
     },
     {
@@ -1208,9 +1208,9 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 48872.75,
-      "changePct": 0.02,
-      "high": 48927.23,
+      "price": 48915.72,
+      "changePct": 0.0209,
+      "high": 48951.14,
       "low": 48154.67
     },
     {
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2662.55,
-      "changePct": 0.021400000000000002,
+      "price": 2665.88,
+      "changePct": 0.0227,
       "high": 2667.65,
       "low": 2620.11
     },
