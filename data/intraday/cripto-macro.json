@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 10:14",
+  "updated_at": "21/12/2026 10:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,20 +1128,20 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165061.4,
-      "changePct": 0.0002,
-      "high": 165255.08,
-      "low": 163721.63
+      "price": 167002.88,
+      "changePct": 0.0118,
+      "high": 167002.88,
+      "low": 165210.66
     },
     {
       "ticker": "INDEXBVMF:IFIX",
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3468.77,
-      "changePct": 0.0127,
-      "high": 3489.59,
-      "low": 3419.89
+      "price": 3495.88,
+      "changePct": 0.0078000000000000005,
+      "high": 3495.88,
+      "low": 3469.14
     },
     {
       "ticker": "INDEXBVMF:SMLL",
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11606.96,
-      "changePct": -0.0034000000000000002,
-      "high": 11648.86,
-      "low": 11544.05
+      "price": 11740.88,
+      "changePct": 0.0115,
+      "high": 11740.88,
+      "low": 11607.03
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1209,9 +1209,9 @@
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
       "price": 49574.63,
-      "changePct": 0.0123,
-      "high": 49850.11,
-      "low": 49019.63
+      "changePct": 0,
+      "high": null,
+      "low": null
     },
     {
       "ticker": "INDEXRUSSELL:RUT",
@@ -1238,8 +1238,8 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 10717.14,
-      "changePct": 0.003,
+      "price": 10726.67,
+      "changePct": 0.0039000000000000003,
       "high": 10728.93,
       "low": 10661.37
     },
@@ -1248,9 +1248,9 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25795.64,
-      "changePct": 0.013000000000000001,
-      "high": 25805.59,
+      "price": 25788.7,
+      "changePct": 0.0127,
+      "high": 25809,
       "low": 25619.57
     },
     {
