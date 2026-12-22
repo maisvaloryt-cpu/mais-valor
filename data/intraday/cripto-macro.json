@@ -1,5 +1,5 @@
 {
-  "updated_at": "22/12/2026 12:14",
+  "updated_at": "22/12/2026 12:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 165329.98,
-      "changePct": -0.0123,
+      "price": 165427.19,
+      "changePct": -0.011699999999999999,
       "high": 167336.45,
       "low": 164933.25
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3540.3,
-      "changePct": -0.0022,
+      "price": 3538.82,
+      "changePct": -0.0026,
       "high": 3549.59,
       "low": 3529
     },
@@ -1158,10 +1158,10 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11636.02,
-      "changePct": -0.0113,
+      "price": 11623.99,
+      "changePct": -0.0123,
       "high": 11768.51,
-      "low": 11621.19
+      "low": 11614.24
     },
     {
       "ticker": "INDEXBVMF:IMAB",
@@ -1188,9 +1188,9 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7294.72,
-      "changePct": -0.0074,
-      "high": 7317.05,
+      "price": 7307.39,
+      "changePct": -0.005699999999999999,
+      "high": 7319.7,
       "low": 7290.52
     },
     {
@@ -1198,9 +1198,9 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24660.93,
-      "changePct": -0.014199999999999999,
-      "high": 24765.09,
+      "price": 24716.45,
+      "changePct": -0.012,
+      "high": 24793.6,
       "low": 24655.15
     },
     {
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 49780.25,
-      "changePct": -0.0004,
+      "price": 49788.7,
+      "changePct": -0.0002,
       "high": 49907.04,
       "low": 49694.5
     },
@@ -1218,10 +1218,10 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2680.01,
-      "changePct": -0.0058,
+      "price": 2684.67,
+      "changePct": -0.0040999999999999995,
       "high": 2692.13,
-      "low": 2678.73
+      "low": 2677.67
     },
     {
       "ticker": "CBOE:VIX",
@@ -1238,9 +1238,9 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 10812.19,
-      "changePct": 0.0055000000000000005,
-      "high": 10820.78,
+      "price": 10816.77,
+      "changePct": 0.0059,
+      "high": 10832.01,
       "low": 10753.74
     },
     {
@@ -1248,8 +1248,8 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 25945.56,
-      "changePct": 0.0060999999999999995,
+      "price": 26033.56,
+      "changePct": 0.0096,
       "high": 26069,
       "low": 25842.73
     },
