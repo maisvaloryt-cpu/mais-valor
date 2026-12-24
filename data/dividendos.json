@@ -1,261 +1,9 @@
 {
-  "updated_at": "22/12/2026 22:15",
-  "total": 773,
+  "updated_at": "23/12/2026 22:21",
+  "total": 745,
   "total_registros": 71745,
   "total_ativos": 1652,
   "dividendos": [
-    {
-      "t": "A1MT34",
-      "n": "A1MT34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.1898,
-      "dy": ""
-    },
-    {
-      "t": "A1MT34",
-      "n": "A1MT34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.2129,
-      "dy": ""
-    },
-    {
-      "t": "ADM",
-      "n": "ADM",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.52,
-      "dy": ""
-    },
-    {
-      "t": "AFL",
-      "n": "AFL",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.61,
-      "dy": ""
-    },
-    {
-      "t": "AMGN34",
-      "n": "AMGN34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.3365,
-      "dy": ""
-    },
-    {
-      "t": "APO",
-      "n": "APO",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.563,
-      "dy": ""
-    },
-    {
-      "t": "CHVX34",
-      "n": "CHVX34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.975,
-      "dy": ""
-    },
-    {
-      "t": "CHVX34",
-      "n": "CHVX34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 1.0146,
-      "dy": ""
-    },
-    {
-      "t": "CVX",
-      "n": "CVX",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 1.78,
-      "dy": ""
-    },
-    {
-      "t": "CXAG11",
-      "n": "CXAG11",
-      "tipo": "Rendimento",
-      "com": "2026-10-30",
-      "pag": "2026-11-18",
-      "val": 1.32,
-      "dy": "22.34%"
-    },
-    {
-      "t": "ED",
-      "n": "ED",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.888,
-      "dy": ""
-    },
-    {
-      "t": "EQIX",
-      "n": "EQIX",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 5.16,
-      "dy": ""
-    },
-    {
-      "t": "EXPE",
-      "n": "EXPE",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.48,
-      "dy": ""
-    },
-    {
-      "t": "HAS",
-      "n": "HAS",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.7,
-      "dy": ""
-    },
-    {
-      "t": "IBCR11",
-      "n": "IBCR11",
-      "tipo": "Rendimento",
-      "com": "2026-11-11",
-      "pag": "2026-11-18",
-      "val": 0.35,
-      "dy": "12.69%"
-    },
-    {
-      "t": "IRIM11",
-      "n": "IRIM11",
-      "tipo": "Rendimento",
-      "com": "2026-11-11",
-      "pag": "2026-11-18",
-      "val": 0.75,
-      "dy": "16.06%"
-    },
-    {
-      "t": "MCOR34",
-      "n": "MCOR34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.1133,
-      "dy": ""
-    },
-    {
-      "t": "MPC",
-      "n": "MPC",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 1.1,
-      "dy": ""
-    },
-    {
-      "t": "MSFT34",
-      "n": "MSFT34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.1473,
-      "dy": ""
-    },
-    {
-      "t": "MSFT34",
-      "n": "MSFT34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.164,
-      "dy": ""
-    },
-    {
-      "t": "RBRR11",
-      "n": "RBRR11",
-      "tipo": "Rendimento",
-      "com": "2026-11-11",
-      "pag": "2026-11-18",
-      "val": 0.59,
-      "dy": "11.24%"
-    },
-    {
-      "t": "RBRY11",
-      "n": "RBRY11",
-      "tipo": "Rendimento",
-      "com": "2026-11-11",
-      "pag": "2026-11-18",
-      "val": 1.0,
-      "dy": "17.13%"
-    },
-    {
-      "t": "REGN34",
-      "n": "REGN34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.0595,
-      "dy": ""
-    },
-    {
-      "t": "REGN34",
-      "n": "REGN34",
-      "tipo": "Dividendo",
-      "com": "",
-      "pag": "2026-11-18",
-      "val": 0.0624,
-      "dy": ""
-    },
-    {
-      "t": "RENT3",
-      "n": "RENT3",
-      "tipo": "JRS CAP PROPRIO",
-      "com": "2026-09-25",
-      "pag": "2026-11-18",
-      "val": 0.5566,
-      "dy": "23.61%"
-    },
-    {
-      "t": "RENT4",
-      "n": "RENT4",
-      "tipo": "JRS CAP PROPRIO",
-      "com": "2026-09-25",
-      "pag": "2026-11-18",
-      "val": 0.5566,
-      "dy": "24.19%"
-    },
-    {
-      "t": "TCIN11",
-      "n": "TCIN11",
-      "tipo": "Rendimento",
-      "com": "2026-11-09",
-      "pag": "2026-11-18",
-      "val": 2.67,
-      "dy": "21.96%"
-    },
-    {
-      "t": "VTPL11",
-      "n": "VTPL11",
-      "tipo": "Rendimento",
-      "com": "2026-11-11",
-      "pag": "2026-11-18",
-      "val": 0.5,
-      "dy": "9.10%"
-    },
     {
       "t": "AMAT",
       "n": "AMAT",
@@ -632,7 +380,7 @@
       "com": "2026-08-21",
       "pag": "2026-11-23",
       "val": 0.6741,
-      "dy": "19.83%"
+      "dy": "19.71%"
     },
     {
       "t": "RCFF11",
@@ -5708,7 +5456,7 @@
       "com": "2026-08-21",
       "pag": "2026-12-21",
       "val": 0.2025,
-      "dy": "5.96%"
+      "dy": "5.92%"
     },
     {
       "t": "PETR4",
@@ -5717,7 +5465,7 @@
       "com": "2026-08-21",
       "pag": "2026-12-21",
       "val": 0.4716,
-      "dy": "13.87%"
+      "dy": "13.79%"
     },
     {
       "t": "AFLT3",
@@ -5969,7 +5717,7 @@
       "com": "2026-12-07",
       "pag": "2026-12-23",
       "val": 1.2104,
-      "dy": "35.60%"
+      "dy": "35.39%"
     },
     {
       "t": "CGAS3",
