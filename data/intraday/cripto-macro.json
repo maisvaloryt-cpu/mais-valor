@@ -1,5 +1,5 @@
 {
-  "updated_at": "24/12/2026 10:14",
+  "updated_at": "24/12/2026 10:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1209,9 +1209,9 @@
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
       "price": 50106.46,
-      "changePct": 0.006500000000000001,
-      "high": 50118.84,
-      "low": 49794.08
+      "changePct": 0,
+      "high": null,
+      "low": null
     },
     {
       "ticker": "INDEXRUSSELL:RUT",
