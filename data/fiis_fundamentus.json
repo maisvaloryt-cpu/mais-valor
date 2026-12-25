@@ -1,5 +1,5 @@
 {
-  "updated_at": "23/12/2026 22:01",
+  "updated_at": "24/12/2026 21:59",
   "fiis": {
     "AAZQ11": {
       "ticker": "AAZQ11",
@@ -3886,6 +3886,21 @@
       "cap_rate": 0.0,
       "vacancia": 0.0
     },
+    "IVCI11": {
+      "ticker": "IVCI11",
+      "segmento": "Multicategoria",
+      "preco": 101.2,
+      "ffo_yield": 13.68,
+      "dy": 0.0,
+      "pvp": 1.02,
+      "valor_mercado": 50600000.0,
+      "liq": 1119080.0,
+      "qtd_imoveis": 0.0,
+      "preco_m2": 0.0,
+      "aluguel_m2": 0.0,
+      "cap_rate": 0.0,
+      "vacancia": 0.0
+    },
     "JASC11": {
       "ticker": "JASC11",
       "segmento": "Varejo",
@@ -4525,6 +4540,21 @@
       "pvp": 0.71,
       "valor_mercado": 70027600.0,
       "liq": 64094.0,
+      "qtd_imoveis": 0.0,
+      "preco_m2": 0.0,
+      "aluguel_m2": 0.0,
+      "cap_rate": 0.0,
+      "vacancia": 0.0
+    },
+    "LSII11": {
+      "ticker": "LSII11",
+      "segmento": "Residencial",
+      "preco": 11.0,
+      "ffo_yield": -1.14,
+      "dy": 0.0,
+      "pvp": 1.0,
+      "valor_mercado": 55000000.0,
+      "liq": 114.0,
       "qtd_imoveis": 0.0,
       "preco_m2": 0.0,
       "aluguel_m2": 0.0,

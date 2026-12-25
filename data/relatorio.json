@@ -1,5 +1,5 @@
 {
-  "gerado_em": "23/12/2026 22:21",
+  "gerado_em": "24/12/2026 22:16",
   "historico_mensal": {
     "total": 1600,
     "ok": 1597,
@@ -27,107 +27,107 @@
       {
         "ticker": "AALR3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AAZQ11",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "ABCB4",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "ABCP11",
         "ultimo": "2026-12-11",
-        "dias_atras": 12
+        "dias_atras": 13
       },
       {
         "ticker": "ABEV3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "ADHM3",
         "ultimo": "2026-09-18",
-        "dias_atras": 96
+        "dias_atras": 97
       },
       {
         "ticker": "ADSH11",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AEDU3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AEFI11",
         "ultimo": "2026-09-18",
-        "dias_atras": 96
+        "dias_atras": 97
       },
       {
         "ticker": "AERI3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AERO11",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AFCR11",
         "ultimo": "2026-12-11",
-        "dias_atras": 12
+        "dias_atras": 13
       },
       {
         "ticker": "AFHF11",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AFHI11",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AFLT3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AFOF11",
         "ultimo": "2026-09-18",
-        "dias_atras": 96
+        "dias_atras": 97
       },
       {
         "ticker": "AGCX11",
         "ultimo": "2026-12-11",
-        "dias_atras": 12
+        "dias_atras": 13
       },
       {
         "ticker": "AGRO3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AGRX11",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       },
       {
         "ticker": "AGXY3",
         "ultimo": "2026-12-16",
-        "dias_atras": 7
+        "dias_atras": 8
       }
     ]
   },
   "cotacoes": {
-    "atualizado_em": "23/12/2026 22:01",
+    "atualizado_em": "24/12/2026 21:59",
     "total_acoes": 481,
     "total_fiis": 519,
     "fallbacks": 996,
@@ -257,10 +257,10 @@
       "TENE5",
       "OIBR3",
       "OSXB3",
-      "SHUL3",
-      "BAUH4",
       "EGGY3",
       "CCTY3",
+      "SHUL3",
+      "BAUH4",
       "AGXY3",
       "CORR3",
       "BPHA3",
@@ -284,8 +284,8 @@
       "AZUL3",
       "VTRU3",
       "BMKS3",
-      "MMAQ4",
       "MMAQ3",
+      "MMAQ4",
       "DOTZ3",
       "SBFG3",
       "SOND3",
@@ -421,8 +421,8 @@
       "ALPA3",
       "SMTO3",
       "BPAR3",
-      "TAEE4",
       "TAEE3",
+      "TAEE4",
       "TAEE11",
       "CPFE3",
       "INTB3",
@@ -461,8 +461,8 @@
       "CEBR3",
       "ENMT3",
       "AHEB6",
-      "EQPA6",
       "EQPA7",
+      "EQPA6",
       "ALUP4",
       "JOPA3",
       "DMVF3",
@@ -569,8 +569,8 @@
       "UNIP5",
       "BRGE7",
       "BRGE8",
-      "BRGE11",
       "BRGE5",
+      "BRGE11",
       "ALPK3",
       "SIMH3",
       "UNIP6",
@@ -1131,13 +1131,13 @@
     ]
   },
   "fundamentus": {
-    "atualizado_em": "23/12/2026 22:01",
+    "atualizado_em": "24/12/2026 21:58",
     "total_acoes": 998,
-    "total_fiis": 573,
-    "atualizado_fiis": "23/12/2026 22:01"
+    "total_fiis": 575,
+    "atualizado_fiis": "24/12/2026 21:59"
   },
   "criptos": {
-    "atualizado_em": "23/12/2026 22:39 UTC",
+    "atualizado_em": "24/12/2026 22:34 UTC",
     "total_moedas": 100,
     "com_dados": 100,
     "sem_dados": 0,
@@ -1155,7 +1155,7 @@
     "acoes_com_historico": 1597,
     "fiis_com_historico": 413,
     "cotacoes_atuais": 1000,
-    "indicadores_fundamentus": 1571,
+    "indicadores_fundamentus": 1573,
     "criptos_atuais": 100,
     "status_geral": "✅ OK"
   }
