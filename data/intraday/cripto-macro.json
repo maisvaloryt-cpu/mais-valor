@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 13:44",
+  "updated_at": "29/12/2026 14:14",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 168117.98,
-      "changePct": 0.0067,
+      "price": 168300.28,
+      "changePct": 0.0078000000000000005,
       "high": 168513.66,
       "low": 166998.56
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3630.82,
-      "changePct": 0.0063,
+      "price": 3630.42,
+      "changePct": 0.0062,
       "high": 3635.95,
       "low": 3608.18
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11790.62,
-      "changePct": 0.0062,
+      "price": 11801.5,
+      "changePct": 0.0070999999999999995,
       "high": 11814.72,
       "low": 11717.98
     },
@@ -1188,28 +1188,28 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7397.59,
-      "changePct": -0.0029,
+      "price": 7391.49,
+      "changePct": -0.0037,
       "high": 7418.03,
-      "low": 7393.84
+      "low": 7388.49
     },
     {
       "ticker": "INDEXNASDAQ:.IXIC",
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 25032.19,
-      "changePct": -0.0023,
+      "price": 24987.43,
+      "changePct": -0.0040999999999999995,
       "high": 25114.65,
-      "low": 25006.94
+      "low": 24971.87
     },
     {
       "ticker": "INDEXDJX:.DJI",
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 50424.96,
-      "changePct": -0.0011,
+      "price": 50420.27,
+      "changePct": -0.0012,
       "high": 50584.99,
       "low": 50387.31
     },
@@ -1218,10 +1218,10 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2686.32,
-      "changePct": -0.0022,
+      "price": 2686.55,
+      "changePct": -0.0021,
       "high": 2697.44,
-      "low": 2684.8
+      "low": 2684.73
     },
     {
       "ticker": "CBOE:VIX",
@@ -1248,7 +1248,7 @@
       "stale": false,
       "descricao": "DAX (Alemanha)",
       "tipo": "Índice Global",
-      "price": 26511.68,
+      "price": 26513.73,
       "changePct": 0.0022,
       "high": 26545.62,
       "low": 26434.7
