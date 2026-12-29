@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 17:14",
+  "updated_at": "29/12/2026 17:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1128,8 +1128,8 @@
       "stale": false,
       "descricao": "Ibovespa",
       "tipo": "Índice BR",
-      "price": 168612.7,
-      "changePct": 0.0097,
+      "price": 168300.13,
+      "changePct": 0.0078000000000000005,
       "high": 168840.11,
       "low": 166998.56
     },
@@ -1138,8 +1138,8 @@
       "stale": false,
       "descricao": "IFIX (FIIs)",
       "tipo": "Índice BR",
-      "price": 3631.95,
-      "changePct": 0.0067,
+      "price": 3633.3,
+      "changePct": 0.006999999999999999,
       "high": 3635.95,
       "low": 3608.18
     },
@@ -1158,8 +1158,8 @@
       "stale": false,
       "descricao": "Índice Dividendos",
       "tipo": "Índice BR",
-      "price": 11834.17,
-      "changePct": 0.009899999999999999,
+      "price": 11821.63,
+      "changePct": 0.0089,
       "high": 11852.79,
       "low": 11717.98
     },
@@ -1188,8 +1188,8 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7391.8,
-      "changePct": -0.0037,
+      "price": 7394.35,
+      "changePct": -0.0033,
       "high": 7418.03,
       "low": 7376.74
     },
@@ -1198,8 +1198,8 @@
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24917.33,
-      "changePct": -0.0069,
+      "price": 24933.74,
+      "changePct": -0.0063,
       "high": 25114.65,
       "low": 24882.17
     },
@@ -1208,8 +1208,8 @@
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 50474.76,
-      "changePct": -0.0001,
+      "price": 50466.93,
+      "changePct": -0.0003,
       "high": 50584.99,
       "low": 50344.04
     },
@@ -1218,8 +1218,8 @@
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2682.53,
-      "changePct": -0.0036,
+      "price": 2685.84,
+      "changePct": -0.0024,
       "high": 2697.44,
       "low": 2678.43
     },
