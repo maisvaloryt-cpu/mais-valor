@@ -1,5 +1,5 @@
 {
-  "updated_at": "31/12/2026 13:14",
+  "updated_at": "31/12/2026 13:44",
   "cripto": [
     {
       "ticker": "BTC",
@@ -1188,40 +1188,40 @@
       "stale": false,
       "descricao": "S&P 500",
       "tipo": "Índice EUA",
-      "price": 7252.1,
-      "changePct": -0.0108,
+      "price": 7244.48,
+      "changePct": -0.011899999999999999,
       "high": 7322.6,
-      "low": 7249.6
+      "low": 7238.53
     },
     {
       "ticker": "INDEXNASDAQ:.IXIC",
       "stale": false,
       "descricao": "Nasdaq Composite",
       "tipo": "Índice EUA",
-      "price": 24402.06,
-      "changePct": -0.013300000000000001,
+      "price": 24376.67,
+      "changePct": -0.0143,
       "high": 24704.32,
-      "low": 24392.99
+      "low": 24351.21
     },
     {
       "ticker": "INDEXDJX:.DJI",
       "stale": false,
       "descricao": "Dow Jones Industrial",
       "tipo": "Índice EUA",
-      "price": 49469.14,
-      "changePct": -0.009899999999999999,
+      "price": 49411.86,
+      "changePct": -0.011000000000000001,
       "high": 49843.87,
-      "low": 49457.44
+      "low": 49383.84
     },
     {
       "ticker": "INDEXRUSSELL:RUT",
       "stale": false,
       "descricao": "Russell 2000",
       "tipo": "Índice EUA",
-      "price": 2614.99,
-      "changePct": -0.011399999999999999,
+      "price": 2610.54,
+      "changePct": -0.0131,
       "high": 2638.35,
-      "low": 2614.04
+      "low": 2610.54
     },
     {
       "ticker": "CBOE:VIX",
@@ -1238,8 +1238,8 @@
       "stale": false,
       "descricao": "FTSE 100 (Reino Unido)",
       "tipo": "Índice Global",
-      "price": 10954.15,
-      "changePct": 0.0005,
+      "price": 10960.29,
+      "changePct": 0.0011,
       "high": 10981.5,
       "low": 10939.94
     },
